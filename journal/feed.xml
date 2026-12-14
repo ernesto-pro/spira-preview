@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>SPIRA Beach Club — Journal</title>
+    <link>https://ernesto-pro.github.io/spira-preview/journal/</link>
+    <description>Il Journal di SPIRA: storie da Fregene, cucina di mare, cultura del Sunset e giornate lente sul lungomare. Appunti dal beach club, senza rumore.</description>
+    <language>it-IT</language>
+    <copyright>© SPIRA Beach Club</copyright>
+    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <atom:link href="https://ernesto-pro.github.io/spira-preview/journal/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://ernesto-pro.github.io/spira-preview/media/og-spira.png</url>
+      <title>SPIRA Beach Club</title>
+      <link>https://ernesto-pro.github.io/spira-preview/</link>
+    </image>
+    <item>
+      <title>L’arte mediterranea di rallentare</title>
+      <link>https://ernesto-pro.github.io/spira-preview/journal/the-mediterranean-art-of-slowing-down/</link>
+      <guid isPermaLink="true">https://ernesto-pro.github.io/spira-preview/journal/the-mediterranean-art-of-slowing-down/</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:modified>Fri, 27 Nov 2026 12:00:00 GMT</dc:modified>
+      <category>slow-living</category>
+      <dc:creator>SPIRA Beach Club</dc:creator>
+      <description>Rallentare non significa non fare nulla: significa scegliere il ritmo giusto per il mare, la tavola e una conversazione.</description>
+    </item>
+    <item>
+      <title>La cultura del Sunset vicino Roma</title>
+      <link>https://ernesto-pro.github.io/spira-preview/journal/sunset-culture-roman-coast/</link>
+      <guid isPermaLink="true">https://ernesto-pro.github.io/spira-preview/journal/sunset-culture-roman-coast/</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:modified>Fri, 27 Nov 2026 12:00:00 GMT</dc:modified>
+      <category>the-coast</category>
+      <dc:creator>SPIRA Beach Club</dc:creator>
+      <description>Perché il Sunset, sulla costa romana, è un appuntamento sociale prima che uno spettacolo: luce, attesa, aperitivo.</description>
+    </item>
+    <item>
+      <title>Il pranzo lungo, quando il mare dà il ritmo</title>
+      <link>https://ernesto-pro.github.io/spira-preview/journal/the-long-lunch/</link>
+      <guid isPermaLink="true">https://ernesto-pro.github.io/spira-preview/journal/the-long-lunch/</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:modified>Fri, 27 Nov 2026 12:00:00 GMT</dc:modified>
+      <category>food-drinks</category>
+      <dc:creator>SPIRA Beach Club</dc:creator>
+      <description>Un pranzo di mare non si misura in portate: si misura nel tempo che concediamo alla tavola, all’ombra e alla conversazione.</description>
+    </item>
+    <item>
+      <title>Organizzare una festa sul mare, senza improvvisare</title>
+      <link>https://ernesto-pro.github.io/spira-preview/journal/planning-a-celebration-by-the-sea/</link>
+      <guid isPermaLink="true">https://ernesto-pro.github.io/spira-preview/journal/planning-a-celebration-by-the-sea/</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+      <dc:modified>Fri, 27 Nov 2026 12:00:00 GMT</dc:modified>
+      <category>events</category>
+      <dc:creator>SPIRA Beach Club</dc:creator>
+      <description>Dall’occasione al numero degli ospiti: le domande giuste per una celebrazione sulla spiaggia o in terrazza.</description>
+    </item>
+    <item>
+      <title>Fregene oltre la spiaggia: pineta e lungomare</title>
+      <link>https://ernesto-pro.github.io/spira-preview/journal/fregene-beyond-the-beach/</link>
+      <guid isPermaLink="true">https://ernesto-pro.github.io/spira-preview/journal/fregene-beyond-the-beach/</guid>
+      <pubDate>Fri, 03 Jul 2026 12:00:00 GMT</pubDate>
+      <dc:modified>Fri, 27 Nov 2026 12:00:00 GMT</dc:modified>
+      <category>the-coast</category>
+      <dc:creator>SPIRA Beach Club</dc:creator>
+      <description>La pineta, il lungomare e i percorsi a piedi raccontano un lato di Fregene che non si vede dall’ombrellone.</description>
+    </item>
+    <item>
+      <title>Una giornata a SPIRA, dall’alba al Sunset</title>
+      <link>https://ernesto-pro.github.io/spira-preview/journal/a-day-at-spira/</link>
+      <guid isPermaLink="true">https://ernesto-pro.github.io/spira-preview/journal/a-day-at-spira/</guid>
+      <pubDate>Fri, 12 Jun 2026 12:00:00 GMT</pubDate>
+      <dc:modified>Fri, 27 Nov 2026 12:00:00 GMT</dc:modified>
+      <category>experiences</category>
+      <dc:creator>SPIRA Beach Club</dc:creator>
+      <description>Come cambia il ritmo di una giornata al club: la spiaggia al mattino, la fonte nel pomeriggio, il bar quando la luce scende.</description>
+    </item>
+  </channel>
+</rss>
