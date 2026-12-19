@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"c","k":"journal/planning-a-celebration-by-the-sea","s":["journal"]},"h":65600,"c":"$Q4"}]]
 2:[["children",{"s":{"n":"locale","t":"d","k":"es","s":["aperitivo","bar","come-arrivare","contatti","cookie-policy","design-system","dossier","esperienze","eventi","eventi-privati","faq","fregene","journal","llms-full.txt","llms.txt","lounge-pool","mappa-del-sito","prenota","privacy-policy","ristorante","spiaggia","typography"]},"h":196656,"c":"$Q3"}]]
 1:[["children",{"s":"(intl)","h":131184,"c":"$Q2"}]]
-0:{"b":"yN6sgXgwMjXctlpwEmZGL","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"1aikWkMcT1hQoam-ISmNX","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
