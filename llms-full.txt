@@ -1924,3 +1924,7 @@ La parte más útil es la conversación. Contar la ocasión, el número de invit
 - Sitemap: https://ernesto-pro.github.io/spira-preview/sitemap.xml
 - Mappa leggibile: https://ernesto-pro.github.io/spira-preview/mappa-del-sito/
 - Mappa compatta: https://ernesto-pro.github.io/spira-preview/llms.txt
+- RSS Italiano: https://ernesto-pro.github.io/spira-preview/journal/feed.xml
+- RSS English: https://ernesto-pro.github.io/spira-preview/en/journal/feed.xml
+- RSS Français: https://ernesto-pro.github.io/spira-preview/fr/journal/feed.xml
+- RSS Español: https://ernesto-pro.github.io/spira-preview/es/journal/feed.xml

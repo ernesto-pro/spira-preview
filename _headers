@@ -35,3 +35,12 @@
 
 /journal/feed.xml
   Cache-Control: public, max-age=1800, must-revalidate
+
+/en/journal/feed.xml
+  Cache-Control: public, max-age=1800, must-revalidate
+
+/fr/journal/feed.xml
+  Cache-Control: public, max-age=1800, must-revalidate
+
+/es/journal/feed.xml
+  Cache-Control: public, max-age=1800, must-revalidate

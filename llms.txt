@@ -71,6 +71,79 @@ SPIRA Beach Club si trova a Fregene (Fiumicino), vicino a Roma. Ultima revisione
 - Français: [Beach](https://ernesto-pro.github.io/spira-preview/fr/plage/) · [Lounge Pool](https://ernesto-pro.github.io/spira-preview/fr/lounge-pool/) · [Restaurant](https://ernesto-pro.github.io/spira-preview/fr/restaurant/) · [Cocktail Bar](https://ernesto-pro.github.io/spira-preview/fr/bar/) · [Sunset](https://ernesto-pro.github.io/spira-preview/fr/aperitif/) · [Events](https://ernesto-pro.github.io/spira-preview/fr/evenements/) · [Réservations](https://ernesto-pro.github.io/spira-preview/fr/reserver/)
 - Español: [Beach](https://ernesto-pro.github.io/spira-preview/es/playa/) · [Lounge Pool](https://ernesto-pro.github.io/spira-preview/es/lounge-pool/) · [Restaurant](https://ernesto-pro.github.io/spira-preview/es/restaurante/) · [Cocktail Bar](https://ernesto-pro.github.io/spira-preview/es/bar/) · [Sunset](https://ernesto-pro.github.io/spira-preview/es/atardecer/) · [Events](https://ernesto-pro.github.io/spira-preview/es/eventos/) · [Reservas](https://ernesto-pro.github.io/spira-preview/es/reservar/)
 
+## Pagine localizzate
+
+### Italiano
+
+- [Beach](https://ernesto-pro.github.io/spira-preview/spiaggia/): Spiaggia attrezzata a Fregene: lettini, ombrelloni, cabine e ombra sul mare, vicino Roma. Scopri come funziona la giornata e invia la tua richiesta a SPIRA.
+- [Lounge Pool](https://ernesto-pro.github.io/spira-preview/lounge-pool/): Lounge Pool di SPIRA a Fregene: acqua, ombra e lettini in un angolo raccolto a pochi passi dalla spiaggia. Un altro ritmo di pomeriggio, vicino Roma.
+- [Restaurant](https://ernesto-pro.github.io/spira-preview/ristorante/): Ristorante sul mare a Fregene: cucina mediterranea, pescato del giorno, pranzo in terrazza e cena a pochi passi dall’acqua. Invia la richiesta a SPIRA.
+- [Cocktail Bar](https://ernesto-pro.github.io/spira-preview/bar/): Il cocktail bar di SPIRA a Fregene: classici, drink della casa e vini, tra la spiaggia e l’aperitivo al Sunset. Un bancone senza fretta, a pochi metri dal mare.
+- [Sunset](https://ernesto-pro.github.io/spira-preview/aperitivo/): Aperitivo sul mare a Fregene, vicino Roma: cocktail, terrazza e il Sunset davanti. Arriva per un bicchiere o resta per cena. Invia la richiesta a SPIRA.
+- [Events](https://ernesto-pro.github.io/spira-preview/eventi/): Gli eventi di SPIRA a Fregene, vicino Roma: serate, musica e appuntamenti sul mare. Il calendario pubblica solo le date confermate. Scopri cosa succede al club.
+- [Private Events](https://ernesto-pro.github.io/spira-preview/eventi-privati/): Location per eventi sul mare vicino Roma: feste private, matrimoni e serate aziendali a Fregene, con spiaggia, cucina e terrazza. Racconta la tua idea a SPIRA.
+- [Experiences](https://ernesto-pro.github.io/spira-preview/esperienze/): Esperienze beach club Fregene: spiaggia, La Lounge Pool, ristorante, bar, Sunset ed eventi. Scegli come vivere la giornata e invia una sola richiesta a SPIRA.
+- [Fregene](https://ernesto-pro.github.io/spira-preview/fregene/): Fregene, tra Roma e il mare: spiaggia, pineta, lungomare e come vivere la costa in una giornata. La guida di SPIRA Beach Club, con consigli pratici.
+- [Come arrivare](https://ernesto-pro.github.io/spira-preview/come-arrivare/): Come arrivare a Fregene da Roma, Fiumicino e dall’aeroporto: auto, treno e bus, tempi e parcheggi. Le indicazioni pratiche di SPIRA Beach Club.
+- [Prenotazioni](https://ernesto-pro.github.io/spira-preview/prenota/): Prenotazione beach club Fregene: invia la richiesta per spiaggia, La Lounge Pool, ristorante o evento. Ti rispondiamo con disponibilità e dettagli, senza pagamenti.
+- [Contatti](https://ernesto-pro.github.io/spira-preview/contatti/): Contatti beach club Fregene: email, telefono e Instagram di SPIRA, indirizzo sul lungomare e risposta alle richieste. Scrivici per informazioni o prenotazioni.
+- [FAQ](https://ernesto-pro.github.io/spira-preview/faq/): Domande frequenti beach club Fregene: spiaggia, lettini, ristorante, bambini, eventi e richieste. Le risposte di SPIRA, prima di arrivare in spiaggia.
+
+### English
+
+- [Beach](https://ernesto-pro.github.io/spira-preview/en/beach/): The equipped beach at SPIRA in Fregene, near Rome: sunbeds, parasols, cabins and shade by the sea. See how the day works and send your request.
+- [Lounge Pool](https://ernesto-pro.github.io/spira-preview/en/lounge-pool/): Lounge Pool at SPIRA in Fregene: water, shade and sunbeds in a quiet corner a few steps from the beach. Another pace for the afternoon, near Rome.
+- [Restaurant](https://ernesto-pro.github.io/spira-preview/en/restaurant/): Seaside restaurant in Fregene: Mediterranean cooking, the day’s catch, lunch on the terrace and dinner a few steps from the water. Send your request to SPIRA.
+- [Cocktail Bar](https://ernesto-pro.github.io/spira-preview/en/bar/): SPIRA’s cocktail bar in Fregene: classics, house drinks and wines between the beach and the Sunset aperitivo. An unhurried counter, metres from the sea.
+- [Sunset](https://ernesto-pro.github.io/spira-preview/en/sunset-aperitivo/): Seaside aperitivo in Fregene, near Rome: cocktails, a terrace and the Sunset in front of you. Come for a drink or stay for dinner. Send your request.
+- [Events](https://ernesto-pro.github.io/spira-preview/en/events/): SPIRA’s events in Fregene, near Rome: evenings, music and dates by the sea. The calendar publishes confirmed dates only. See what happens at the club.
+- [Private Events](https://ernesto-pro.github.io/spira-preview/en/private-events/): A seaside venue for events near Rome: private parties, weddings and company evenings in Fregene, with beach, kitchen and terrace. Tell SPIRA your idea.
+- [Experiences](https://ernesto-pro.github.io/spira-preview/en/experiences/): Beach club experiences in Fregene: beach, Lounge Pool, restaurant, bar, Sunset and events. Choose how to spend the day and send one request to SPIRA.
+- [Fregene](https://ernesto-pro.github.io/spira-preview/en/fregene/): Fregene, between Rome and the sea: beach, pinewood, seafront and how to spend a day on this stretch of coast. The SPIRA Beach Club guide.
+- [Getting here](https://ernesto-pro.github.io/spira-preview/en/getting-here/): How to get to Fregene from Rome, Fiumicino and the airport: car, train and bus, times and parking. Practical directions from SPIRA Beach Club.
+- [Bookings](https://ernesto-pro.github.io/spira-preview/en/book/): Beach club booking in Fregene: send your request for the beach, Lounge Pool, the restaurant or an event. We reply with availability and details, no payment.
+- [Contact](https://ernesto-pro.github.io/spira-preview/en/contact/): Contact SPIRA Beach Club in Fregene: email, phone and Instagram, the address on the seafront and how we reply to requests. Write to us for information.
+- [FAQ](https://ernesto-pro.github.io/spira-preview/en/faq/): Frequently asked questions about the Fregene beach club: beach, sunbeds, restaurant, children, events and requests. SPIRA’s answers before you arrive.
+
+### Français
+
+- [Beach](https://ernesto-pro.github.io/spira-preview/fr/plage/): La plage aménagée de SPIRA à Fregene, près de Rome : transats, parasols, cabines et ombre au bord de la mer. Découvrez la journée et envoyez votre demande.
+- [Lounge Pool](https://ernesto-pro.github.io/spira-preview/fr/lounge-pool/): Lounge Pool de SPIRA à Fregene : eau, ombre et transats dans un coin tranquille à quelques pas de la plage. Un autre rythme pour l’après-midi, près de Rome.
+- [Restaurant](https://ernesto-pro.github.io/spira-preview/fr/restaurant/): Restaurant en bord de mer à Fregene : cuisine méditerranéenne, pêche du jour, déjeuner en terrasse et dîner à quelques pas de l’eau. Envoyez votre demande.
+- [Cocktail Bar](https://ernesto-pro.github.io/spira-preview/fr/bar/): Le bar à cocktails de SPIRA à Fregene : classiques, créations maison et vins, entre la plage et l’apéritif au Sunset. Un comptoir sans hâte, près de la mer.
+- [Sunset](https://ernesto-pro.github.io/spira-preview/fr/aperitif/): L’apéritif en bord de mer à Fregene, près de Rome : cocktails, terrasse et Sunset devant vous. Venez pour un verre ou restez dîner. Envoyez votre demande.
+- [Events](https://ernesto-pro.github.io/spira-preview/fr/evenements/): Les événements de SPIRA à Fregene, près de Rome : soirées, musique et rendez-vous au bord de la mer. Le calendrier ne publie que les dates confirmées.
+- [Private Events](https://ernesto-pro.github.io/spira-preview/fr/evenements-prives/): Un lieu pour vos événements en bord de mer près de Rome : fêtes privées, mariages et soirées d’entreprise à Fregene, avec plage, cuisine et terrasse.
+- [Experiences](https://ernesto-pro.github.io/spira-preview/fr/experiences/): Expériences au beach club à Fregene : plage, Le Lounge Pool, restaurant, bar, Sunset et événements. Choisissez votre journée et envoyez une seule demande à SPIRA.
+- [Fregene](https://ernesto-pro.github.io/spira-preview/fr/fregene/): Fregene, entre Rome et la mer : plage, pinède, front de mer et comment passer une journée sur cette côte. Le guide de SPIRA Beach Club.
+- [Comment venir](https://ernesto-pro.github.io/spira-preview/fr/comment-venir/): Comment rejoindre Fregene depuis Rome, Fiumicino et l’aéroport : voiture, train et bus, temps de trajet et stationnement. Les indications de SPIRA Beach Club.
+- [Réservations](https://ernesto-pro.github.io/spira-preview/fr/reserver/): Réservation beach club à Fregene : envoyez votre demande pour la plage, Le Lounge Pool, le restaurant ou un événement. Nous répondons avec les disponibilités.
+- [Contact](https://ernesto-pro.github.io/spira-preview/fr/contact/): Contactez SPIRA Beach Club à Fregene : e-mail, téléphone et Instagram, l’adresse sur le front de mer et notre réponse aux demandes. Écrivez-nous.
+- [FAQ](https://ernesto-pro.github.io/spira-preview/fr/faq/): Questions fréquentes sur le beach club à Fregene : plage, transats, restaurant, enfants, événements et demandes. Les réponses de SPIRA avant d’arriver.
+
+### Español
+
+- [Beach](https://ernesto-pro.github.io/spira-preview/es/playa/): La playa equipada de SPIRA en Fregene, cerca de Roma: hamacas, sombrillas, cabinas y sombra junto al mar. Descubre cómo es el día y envía tu solicitud.
+- [Lounge Pool](https://ernesto-pro.github.io/spira-preview/es/lounge-pool/): Lounge Pool de SPIRA en Fregene: agua, sombra y hamacas en un rincón tranquilo a pocos pasos de la playa. Otro ritmo para la tarde, cerca de Roma.
+- [Restaurant](https://ernesto-pro.github.io/spira-preview/es/restaurante/): Restaurante junto al mar en Fregene: cocina mediterránea, pescado del día, comida en la terraza y cena a pocos pasos del agua. Envía tu solicitud.
+- [Cocktail Bar](https://ernesto-pro.github.io/spira-preview/es/bar/): La coctelería de SPIRA en Fregene: clásicos, propuestas de la casa y vinos entre la playa y el aperitivo al Sunset. Una barra sin prisa, junto al mar.
+- [Sunset](https://ernesto-pro.github.io/spira-preview/es/atardecer/): Aperitivo junto al mar en Fregene, cerca de Roma: cócteles, terraza y el Sunset delante. Ven por una copa o quédate a cenar. Envía tu solicitud.
+- [Events](https://ernesto-pro.github.io/spira-preview/es/eventos/): Los eventos de SPIRA en Fregene, cerca de Roma: noches, música y citas junto al mar. El calendario solo publica fechas confirmadas.
+- [Private Events](https://ernesto-pro.github.io/spira-preview/es/eventos-privados/): Un espacio para eventos junto al mar cerca de Roma: fiestas privadas, bodas y noches de empresa en Fregene, con playa, cocina y terraza.
+- [Experiences](https://ernesto-pro.github.io/spira-preview/es/experiencias/): Experiencias en el beach club de Fregene: playa, La Lounge Pool, restaurante, bar, Sunset y eventos. Elige tu día y envía una sola solicitud a SPIRA.
+- [Fregene](https://ernesto-pro.github.io/spira-preview/es/fregene/): Fregene, entre Roma y el mar: playa, pinar, paseo marítimo y cómo vivir un día en esta costa. La guía de SPIRA Beach Club.
+- [Cómo llegar](https://ernesto-pro.github.io/spira-preview/es/como-llegar/): Cómo llegar a Fregene desde Roma, Fiumicino y el aeropuerto: coche, tren y autobús, tiempos y aparcamiento. Las indicaciones de SPIRA Beach Club.
+- [Reservas](https://ernesto-pro.github.io/spira-preview/es/reservar/): Reserva en el beach club de Fregene: envía tu solicitud para la playa, La Lounge Pool, el restaurante o un evento. Respondemos con disponibilidad y detalles.
+- [Contacto](https://ernesto-pro.github.io/spira-preview/es/contacto/): Contacta con SPIRA Beach Club en Fregene: email, teléfono e Instagram, la dirección en el paseo marítimo y cómo respondemos a las solicitudes.
+- [FAQ](https://ernesto-pro.github.io/spira-preview/es/faq/): Preguntas frecuentes del beach club de Fregene: playa, hamacas, restaurante, niños, eventos y solicitudes. Las respuestas de SPIRA antes de llegar.
+
+## FAQ per lingua
+
+- [Italiano FAQ](https://ernesto-pro.github.io/spira-preview/faq/): 3 gruppi, 10 risposte pubblicate; il testo completo è in llms-full.txt.
+- [English FAQ](https://ernesto-pro.github.io/spira-preview/en/faq/): 3 gruppi, 10 risposte pubblicate; il testo completo è in llms-full.txt.
+- [Français FAQ](https://ernesto-pro.github.io/spira-preview/fr/faq/): 3 gruppi, 10 risposte pubblicate; il testo completo è in llms-full.txt.
+- [Español FAQ](https://ernesto-pro.github.io/spira-preview/es/faq/): 3 gruppi, 10 risposte pubblicate; il testo completo è in llms-full.txt.
+
 ## Domande frequenti
 
 ### Come funziona la prenotazione?

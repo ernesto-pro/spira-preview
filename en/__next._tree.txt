@@ -5,4 +5,4 @@
 3:[["children",{"s":"__PAGE__","h":128}]]
 2:[["children",{"s":{"n":"locale","t":"d","k":"en","s":["aperitivo","bar","come-arrivare","contatti","cookie-policy","design-system","dossier","esperienze","eventi","eventi-privati","faq","fregene","journal","llms-full.txt","llms.txt","lounge-pool","mappa-del-sito","prenota","privacy-policy","ristorante","spiaggia","typography"]},"h":65584,"c":"$Q3"}]]
 1:[["children",{"s":"(intl)","h":131184,"c":"$Q2"}]]
-0:{"b":"0ORbPP-clLqlUXIqRUL8t","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"yN6sgXgwMjXctlpwEmZGL","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
