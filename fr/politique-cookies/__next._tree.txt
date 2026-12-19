@@ -1,9 +1,9 @@
 :HL["/spira-preview/_next/static/media/82450a180bcad83c.p.0p-wng2nn8o-p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/spira-preview/_next/static/media/instrument_italic-s.p.4575hf4v74xl4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/spira-preview/_next/static/media/instrument_roman-s.p.3iyl9az7pqihw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/spira-preview/media/generated/cookies-hero/cookies-hero-984.jpg","image",{"fetchPriority":"high","imageSrcSet":"/spira-preview/media/generated/cookies-hero/cookies-hero-480.avif 480w, /spira-preview/media/generated/cookies-hero/cookies-hero-768.avif 768w, /spira-preview/media/generated/cookies-hero/cookies-hero-984.avif 984w","imageSizes":"(max-width: 900px) calc(100vw - 2.4rem), 32vw"}]
+:HL["/spira-preview/media/generated/cookies-hero/cookies-hero-984.jpg","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/spira-preview/media/generated/cookies-hero/cookies-hero-480.avif 480w, /spira-preview/media/generated/cookies-hero/cookies-hero-768.avif 768w, /spira-preview/media/generated/cookies-hero/cookies-hero-984.avif 984w","imageSizes":"(max-width: 900px) calc(100vw - 2.4rem), 32vw"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"c","k":"politique-cookies","s":["journal"]},"h":65600,"c":"$Q4"}]]
-2:[["children",{"s":{"n":"locale","t":"d","k":"fr","s":["aperitivo","bar","come-arrivare","contatti","cookie-policy","design-system","dossier","esperienze","eventi","eventi-privati","faq","fonte","fregene","journal","llms-full.txt","llms.txt","mappa-del-sito","prenota","privacy-policy","ristorante","spiaggia","typography"]},"h":196656,"c":"$Q3"}]]
+2:[["children",{"s":{"n":"locale","t":"d","k":"fr","s":["aperitivo","bar","come-arrivare","contatti","cookie-policy","design-system","dossier","esperienze","eventi","eventi-privati","faq","fregene","journal","llms-full.txt","llms.txt","lounge-pool","mappa-del-sito","prenota","privacy-policy","ristorante","spiaggia","typography"]},"h":196656,"c":"$Q3"}]]
 1:[["children",{"s":"(intl)","h":131184,"c":"$Q2"}]]
-0:{"b":"FTcgQ9nSWDNaYZDKYaLkg","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"0ORbPP-clLqlUXIqRUL8t","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

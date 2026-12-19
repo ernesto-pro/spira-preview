@@ -1,25 +1,25 @@
 # SPIRA Beach Club — corpus completo
 
-> SPIRA Beach Club a Fregene: spiaggia, fonte, ristorante di mare, cocktail bar, aperitivo al Sunset ed eventi.
+> SPIRA è un beach club sulla costa romana, a Fregene: spiaggia, Lounge Pool, cucina mediterranea, design, musica e Sunset.
 
-SPIRA Beach Club si trova a Fregene (Fiumicino), a Fregene, vicino a Roma. Ultima revisione dei fatti: 2026-11-26.
+SPIRA Beach Club si trova a Fregene (Fiumicino), vicino a Roma. Ultima revisione dei fatti: 2026-11-26.
 
 ## Fatti verificati
 
 - Nome pubblico: SPIRA Beach Club
 - Nome breve: SPIRA
-- Tagline: Respira.
-- Descrizione: SPIRA Beach Club a Fregene: spiaggia, fonte, ristorante di mare, cocktail bar, aperitivo al Sunset ed eventi.
+- Tagline: The Art of Summer Living.
+- Descrizione: SPIRA è un beach club sulla costa romana, a Fregene: spiaggia, Lounge Pool, cucina mediterranea, design, musica e Sunset.
 - Lingue di servizio: Italiano, inglese, francese, spagnolo
 - Email ufficiale: info@spirabeachclub.it
 - Instagram ufficiale: https://www.instagram.com/spirabeachclub/
 - Spiaggia: Lettini, ombrelloni, cabine e accesso diretto al mare.
-- La Fonte: Uno spazio d’acqua con lettini e ombra a pochi passi dalla spiaggia.
+- Lounge Pool: Uno spazio d’acqua con lettini e ombra a pochi passi dalla spiaggia.
 - Ristorante di mare: Cucina mediterranea e pescato del giorno in terrazza.
 - Cocktail bar: Cocktail, vini e bancone tra spiaggia e aperitivo.
 - Aperitivo al Sunset: Aperitivo sul mare con vista sul Sunset di Fregene.
 - Eventi privati: Matrimoni, feste e cene private sulla spiaggia e in terrazza.
-- Dotazioni: Spiaggia, La Fonte, Ristorante, Cocktail bar, Eventi privati, Lettini e ombrelloni, Cabine e docce, Accesso diretto al mare
+- Dotazioni: Spiaggia, Lounge Pool, Ristorante, Cocktail bar, Eventi privati, Lettini e ombrelloni, Cabine e docce, Accesso diretto al mare
 - Condizioni di prenotazione: La prenotazione è una richiesta: il club risponde con disponibilità e conferma scritta. Il sito non richiede pagamenti.
 - Canale di prenotazione: Richiesta dal sito o email a info@spirabeachclub.it
 - Valuta: EUR
@@ -35,61 +35,217 @@ SPIRA Beach Club si trova a Fregene (Fiumicino), a Fregene, vicino a Roma. Ultim
 
 ### home — https://ernesto-pro.github.io/spira-preview/
 
-Titolo: Respira. Sei arrivato.
+Titolo: L’estate, nella sua forma più bella.
 
-SPIRA Beach Club è a Fregene: spiaggia, fonte, cucina di mare e ombra. Si arriva per un bagno, si resta per il Sunset.
+Descrizione: SPIRA è un beach club a Fregene, sulla costa romana: spiaggia, Lounge Pool, cucina mediterranea, design e musica. Un nuovo modo di vivere il mare.
 
-### Spiaggia — https://ernesto-pro.github.io/spira-preview/spiaggia/
+SPIRA è un beach club sulla costa romana, dove ospitalità, cucina mediterranea, design e musica si incontrano per dare vita a un’esperienza che accompagna ogni momento della giornata. Dal primo bagno del mattino all’ultimo brindisi della sera.
+
+#### The SPIRA Philosophy
+
+L’arte di vivere l’estate.
+
+SPIRA nasce dal desiderio di reinterpretare la cultura balneare italiana attraverso una sensibilità contemporanea.
+
+Un luogo in cui la bellezza dei dettagli incontra la naturalezza dello stare insieme. Dove il mare dialoga con il design, la cucina racconta il Mediterraneo e la musica accompagna il passaggio dal giorno alla sera.
+
+Materiali naturali, colori autentici, un’ospitalità attenta e un’eleganza mai ostentata definiscono l’identità di SPIRA.
+
+Non soltanto una destinazione, ma un modo di vivere, incontrarsi e ritrovarsi.
+
+- Mare: Il punto di partenza di ogni esperienza. Una presenza che accompagna l’intera giornata.
+- Estetica: Materiali, forme e colori pensati per creare un dialogo naturale tra architettura e paesaggio.
+- Convivialità: Il piacere di condividere una tavola, un brindisi, una giornata speciale.
+- Atmosfera: Un equilibrio tra ospitalità, musica e bellezza, che si trasforma con il passare delle ore.
+
+> «L’estate non è una stagione. È un modo di sentirsi.» — SPIRA — The Art of Summer Living
+
+#### Discover the Experience
+
+Ogni spazio di SPIRA racconta un modo diverso di vivere l’estate. Dalla spiaggia alla Lounge Pool, dalla tavola al cocktail bar, fino agli appuntamenti al tramonto.
+
+- Beach A piedi nudi, sul Mediterraneo. (Spiaggia): Ombrelloni, lettini e cabine in un ambiente pensato per vivere il mare con stile e comfort.
+- Lounge Pool Un’altra dimensione dell’estate. (Lounge Pool): Uno spazio esclusivo in cui acqua, design e convivialità si incontrano, a pochi passi dal mare.
+- Restaurant Il Mediterraneo, a tavola. (Ristorante): Una cucina che celebra il territorio, il mare e il piacere italiano della condivisione.
+- Cocktail Bar L’arte del bere bene. (Cocktail Bar): Cocktail, interpretazioni contemporanee e una selezione di vini da scoprire durante tutta la giornata.
+- Sunset Quando l’estate cambia colore. (Sunset): Musica, aperitivi e incontri nella luce più bella della giornata.
+- Private Events Occasioni che diventano ricordi. (Eventi privati): Un luogo speciale da trasformare nello scenario dei tuoi momenti più importanti.
+
+#### Il tuo passaporto
+
+Componi la tua giornata.
+
+Scegli i momenti che preferisci. Il passaporto si riempie, la giornata prende forma.
+
+#### Explore SPIRA
+
+Il nostro mondo, da esplorare.
+
+Scopri gli ambienti del beach club e lasciati ispirare dalle diverse esperienze che compongono l’universo SPIRA.
+
+Rappresentazione illustrativa del beach club, non in scala. La disposizione degli ambienti è indicativa.
+
+- The Beach Sole e comfort. (Il mare, il sole): Il mare, il sole e il comfort di una spiaggia curata in ogni dettaglio.
+- Lounge Pool Acqua e design. (Acqua e ospitalità): Acqua, design e ospitalità in uno degli ambienti più rappresentativi del club.
+- The Restaurant Cultura mediterranea. (Il piacere della tavola): La cultura mediterranea attraverso il piacere della tavola.
+- The Cocktail Bar Drink e musica. (Il punto d’incontro): Il punto d’incontro tra un drink, una conversazione e la musica.
+- Private Events Occasioni speciali. (Spazi su misura): Spazi da vivere e interpretare per ogni occasione speciale.
+
+#### From Day to Night
+
+SPIRA si trasforma durante la giornata, accompagnando ogni momento con un’atmosfera diversa. Cinque capitoli di una stessa storia, da vivere come si desidera.
+
+- Mattina — The First Light — Il mare del mattino.: Il profumo del caffè, la luce sulla sabbia e il primo bagno. L’inizio di una giornata da dedicare a sé stessi.
+- Pranzo — The Mediterranean Table — Il piacere della tavola.: Sapori mediterranei, un calice di vino e il piacere di ritrovarsi. Il pranzo diventa uno dei momenti più belli della giornata.
+- Pomeriggio — Poolside Living — Tra acqua e sole.: Un tuffo nella Lounge Pool, un cocktail, il sole sulla pelle. Il pomeriggio prende vita tra gli ambienti del club.
+- Tramonto — The Golden Hour — L’ora più attesa.: Il cielo cambia colore, la musica incontra il mare e gli amici si ritrovano. È il momento in cui SPIRA rivela un’altra parte della sua identità.
+- Sera — After Sunset — La bellezza di restare.: La luce delle lanterne, una tavola apparecchiata, nuovi incontri e un ultimo brindisi. Perché le giornate più belle meritano di durare un po’ di più.
+
+#### The Mediterranean Table
+
+Il mare è il nostro ingrediente preferito.
+
+La cucina di SPIRA nasce dall’incontro tra tradizione italiana, cultura mediterranea e ricerca contemporanea.
+
+Il pescato, la stagionalità delle materie prime e il rispetto dei sapori autentici ispirano una proposta pensata per essere condivisa, tra grandi classici e nuove interpretazioni.
+
+Un ristorante sul mare in cui ogni dettaglio, dalla mise en place alla selezione dei vini, contribuisce a raccontare la nostra idea di ospitalità.
+
+- Dal mare: Il pescato e i sapori della costa, interpretati attraverso una cucina che valorizza la materia prima.
+- Dalla terra: La ricchezza del Mediterraneo, tra ortaggi di stagione, erbe aromatiche e ingredienti del territorio.
+- La dolcezza: Il finale di un’esperienza gastronomica che incontra ricordi, tradizione e creatività.
+- La cantina: Una selezione di vini pensata per accompagnare la cucina e i diversi momenti della giornata.
+
+Il menu cambia con la stagione e con il pescato. Per allergie e intolleranze, parlane con noi.
+
+#### The Golden Hour
+
+Ci vediamo al tramonto.
+
+C’è un momento in cui il mare incontra il cielo, la musica cambia e la giornata lascia spazio alla sera.
+
+È il Sunset di SPIRA.
+
+Un appuntamento da vivere tra cocktail, aperitivi, musica e il piacere di ritrovarsi. Un’atmosfera che celebra la cultura mediterranea dello stare insieme, con l’orizzonte come scenografia naturale.
+
+- Aperitivo: Sapori da condividere, calici da far incontrare e la luce più bella della giornata.
+- Mixology: Cocktail iconici e interpretazioni contemporanee, ispirati ai profumi e ai colori del Mediterraneo.
+- Music: Selezioni musicali, DJ set e appuntamenti speciali che accompagnano l’identità del club.
+- People: Incontri, amicizie e nuove conoscenze. Perché sono le persone a rendere speciale un luogo.
+
+Le serate speciali vengono annunciate sui nostri canali. Per un tavolo, scrivici.
+
+#### Private Events & Celebrations
+
+Le occasioni più belle meritano un luogo speciale.
+
+Ci sono momenti che meritano di essere vissuti in maniera diversa.
+
+SPIRA offre ambienti distintivi, una cucina mediterranea e un’ospitalità personalizzata per dare forma a eventi privati, celebrazioni e incontri aziendali.
+
+Ogni progetto nasce dall’ascolto e si sviluppa attraverso la cura degli spazi, della proposta gastronomica, degli allestimenti e dell’intrattenimento.
+
+- Weddings & Ceremonies: Celebrazioni sul mare, in una cornice mediterranea dal carattere contemporaneo.
+- Private Dining: Pranzi e cene private, con proposte gastronomiche dedicate e atmosfere personalizzate.
+- Corporate Events: Presentazioni, incontri aziendali, brand experience e occasioni di networking.
+- Private Parties: Compleanni, anniversari e feste speciali, progettati intorno alla personalità di chi li celebra.
+
+Non pubblichiamo un calendario fisso: ogni richiesta viene valutata in base alla disponibilità.
+
+#### Find Us
+
+Sul litorale di Fregene, SPIRA interpreta una delle destinazioni balneari più iconiche della costa romana attraverso un nuovo concetto di beach club.
+
+A pochi chilometri dalla Capitale e dall’aeroporto di Fiumicino, un luogo in cui ritrovare il piacere dell’estate italiana.
+
+- Località: Fregene · Roma · Italia
+- Regione: Lazio
+- Mare: Mar Tirreno
+- Aeroporto: Fiumicino
+
+#### Your SPIRA Experience
+
+L’estate ti aspetta.
+
+Scegli come vivere SPIRA. Il nostro team sarà a disposizione per accompagnarti nella scelta dell’esperienza più adatta alle tue esigenze.
+
+La prenotazione sarà confermata dal nostro team in base alla disponibilità.
+
+- Beach: Prenota la tua postazione in spiaggia o scopri le nostre formule stagionali.
+- Lounge Pool: Scopri le modalità di accesso e le esperienze dedicate.
+- Restaurant: Riserva il tuo tavolo e scopri la nostra cucina mediterranea.
+- Sunset: Vivi il tramonto di SPIRA e prenota il tuo aperitivo.
+- Private Events: Raccontaci la tua occasione e costruiremo insieme la tua esperienza.
+
+### Beach — https://ernesto-pro.github.io/spira-preview/spiaggia/
 
 Titolo: Spiaggia attrezzata a Fregene — lettini e ombrelloni | SPIRA
 
+Descrizione: Spiaggia attrezzata a Fregene: lettini, ombrelloni, cabine e ombra sul mare, vicino Roma. Scopri come funziona la giornata e invia la tua richiesta a SPIRA.
+
 La spiaggia di SPIRA è uno spazio ampio e silenzioso, dove il mare resta davanti e il resto può aspettare. Un lettino, un ombrellone e la giornata che prende il suo ritmo.
 
-### Fonte — https://ernesto-pro.github.io/spira-preview/fonte/
+### Lounge Pool — https://ernesto-pro.github.io/spira-preview/lounge-pool/
 
-Titolo: La Fonte a Fregene — acqua e ombra | SPIRA Beach Club
+Titolo: Lounge Pool a Fregene — acqua e ombra | SPIRA Beach Club
+
+Descrizione: Lounge Pool di SPIRA a Fregene: acqua, ombra e lettini in un angolo raccolto a pochi passi dalla spiaggia. Un altro ritmo di pomeriggio, vicino Roma.
 
 Un angolo d’acqua e ombra, a pochi passi dalla spiaggia: un luogo per fermarsi, leggere e lasciare che il pomeriggio scorra.
 
-### Ristorante — https://ernesto-pro.github.io/spira-preview/ristorante/
+### Restaurant — https://ernesto-pro.github.io/spira-preview/ristorante/
 
 Titolo: Ristorante sul mare a Fregene — cucina di pesce | SPIRA
 
+Descrizione: Ristorante sul mare a Fregene: cucina mediterranea, pescato del giorno, pranzo in terrazza e cena a pochi passi dall’acqua. Invia la richiesta a SPIRA.
+
 Una cucina mediterranea che parte dal pescato e dalle verdure di stagione. Pochi piatti, scelti bene, con il mare davanti e il tempo dalla parte giusta.
 
-### Bar — https://ernesto-pro.github.io/spira-preview/bar/
+### Cocktail Bar — https://ernesto-pro.github.io/spira-preview/bar/
 
 Titolo: Cocktail bar a Fregene — drink e vini sul mare | SPIRA
 
+Descrizione: Il cocktail bar di SPIRA a Fregene: classici, drink della casa e vini, tra la spiaggia e l’aperitivo al Sunset. Un bancone senza fretta, a pochi metri dal mare.
+
 Il bar è il punto in cui la giornata cambia passo. Cocktail, vini e un bancone dove ci si ferma volentieri, con il mare a pochi metri.
 
-### Aperitivo — https://ernesto-pro.github.io/spira-preview/aperitivo/
+### Sunset — https://ernesto-pro.github.io/spira-preview/aperitivo/
 
 Titolo: Aperitivo al Sunset a Fregene — SPIRA Beach Club
 
+Descrizione: Aperitivo sul mare a Fregene, vicino Roma: cocktail, terrazza e il Sunset davanti. Arriva per un bicchiere o resta per cena. Invia la richiesta a SPIRA.
+
 Il momento in cui il mare si calma, la terrazza si riempie e la giornata trova il suo finale. A SPIRA il Sunset non è uno spettacolo: è un invito.
 
-### Eventi — https://ernesto-pro.github.io/spira-preview/eventi/
+### Events — https://ernesto-pro.github.io/spira-preview/eventi/
 
 Titolo: Eventi a Fregene — serate e appuntamenti | SPIRA
 
+Descrizione: Gli eventi di SPIRA a Fregene, vicino Roma: serate, musica e appuntamenti sul mare. Il calendario pubblica solo le date confermate. Scopri cosa succede al club.
+
 Una serata, un incontro, un appuntamento da segnare. Gli eventi di SPIRA vengono pubblicati solo quando sono confermati: niente date inventate, niente programmi provvisori.
 
-### Eventi privati — https://ernesto-pro.github.io/spira-preview/eventi-privati/
+### Private Events — https://ernesto-pro.github.io/spira-preview/eventi-privati/
 
 Titolo: Location eventi sul mare vicino Roma — SPIRA Fregene
 
-Matrimoni e cerimonie, compleanni, cene private e incontri di lavoro. SPIRA mette a disposizione la terrazza, la spiaggia e la fonte, con una cucina che si adatta all’occasione.
+Descrizione: Location per eventi sul mare vicino Roma: feste private, matrimoni e serate aziendali a Fregene, con spiaggia, cucina e terrazza. Racconta la tua idea a SPIRA.
 
-### Esperienze — https://ernesto-pro.github.io/spira-preview/esperienze/
+Matrimoni e cerimonie, compleanni, cene private e incontri di lavoro. SPIRA mette a disposizione la terrazza, la spiaggia e la Lounge Pool, con una cucina che si adatta all’occasione.
+
+### Experiences — https://ernesto-pro.github.io/spira-preview/esperienze/
 
 Titolo: Esperienze al beach club a Fregene — cosa fare | SPIRA
 
-SPIRA non è una sola cosa: è una giornata che cambia ritmo. Spiaggia, fonte, tavola, bar, Sunset ed eventi, tutti nello stesso posto.
+Descrizione: Esperienze beach club Fregene: spiaggia, La Lounge Pool, ristorante, bar, Sunset ed eventi. Scegli come vivere la giornata e invia una sola richiesta a SPIRA.
+
+SPIRA non è una sola cosa: è una giornata che cambia ritmo. Spiaggia, Lounge Pool, tavola, bar, Sunset ed eventi, tutti nello stesso posto.
 
 ### Fregene — https://ernesto-pro.github.io/spira-preview/fregene/
 
 Titolo: Fregene: guida a spiaggia, pineta e mare | SPIRA
+
+Descrizione: Fregene, tra Roma e il mare: spiaggia, pineta, lungomare e come vivere la costa in una giornata. La guida di SPIRA Beach Club, con consigli pratici.
 
 Fregene è una striscia di costa a nord di Roma, tra pineta, sabbia e mare. Un luogo che vive d’estate e conserva, fuori stagione, un ritmo tutto suo.
 
@@ -97,11 +253,15 @@ Fregene è una striscia di costa a nord di Roma, tra pineta, sabbia e mare. Un l
 
 Titolo: Come arrivare a Fregene da Roma e Fiumicino | SPIRA
 
+Descrizione: Come arrivare a Fregene da Roma, Fiumicino e dall’aeroporto: auto, treno e bus, tempi e parcheggi. Le indicazioni pratiche di SPIRA Beach Club.
+
 Fregene è raggiungibile da Roma, da Fiumicino e dalle principali vie del litorale. Qui trovi le indicazioni pratiche per arrivare a SPIRA.
 
 ### book — https://ernesto-pro.github.io/spira-preview/prenota/
 
 Titolo: Prenotazione beach club Fregene — richiesta | SPIRA
+
+Descrizione: Prenotazione beach club Fregene: invia la richiesta per spiaggia, La Lounge Pool, ristorante o evento. Ti rispondiamo con disponibilità e dettagli, senza pagamenti.
 
 Scegli cosa ti interessa e dicci quando vorresti venire. Ti rispondiamo con disponibilità, dettagli e il modo migliore per organizzare la giornata.
 
@@ -109,11 +269,15 @@ Scegli cosa ti interessa e dicci quando vorresti venire. Ti rispondiamo con disp
 
 Titolo: Contatti del beach club a Fregene — SPIRA
 
+Descrizione: Contatti beach club Fregene: email, telefono e Instagram di SPIRA, indirizzo sul lungomare e risposta alle richieste. Scrivici per informazioni o prenotazioni.
+
 Per una prenotazione, una domanda o un evento: scrivici. Leggiamo tutte le richieste e rispondiamo con informazioni precise.
 
 ### faq — https://ernesto-pro.github.io/spira-preview/faq/
 
 Titolo: Domande frequenti sul beach club a Fregene | SPIRA
+
+Descrizione: Domande frequenti beach club Fregene: spiaggia, lettini, ristorante, bambini, eventi e richieste. Le risposte di SPIRA, prima di arrivare in spiaggia.
 
 Le domande che riceviamo più spesso, con risposte verificate. Se non trovi quello che cerchi, scrivici: aggiorniamo questa pagina.
 
@@ -129,13 +293,13 @@ Scrivici il prima possibile indicando la nuova data. Facciamo il possibile per s
 
 **I bambini sono benvenuti?**
 
-Sì. In spiaggia e alla fonte chiediamo la supervisione di un adulto, soprattutto vicino all’acqua. Segnalaci eventuali esigenze nella richiesta.
+Sì. In spiaggia e alla Lounge Pool chiediamo la supervisione di un adulto, soprattutto vicino all’acqua. Segnalaci eventuali esigenze nella richiesta.
 
 **Il club è accessibile?**
 
 Stiamo verificando i dettagli sull’accessibilità con il club. Scrivici con la tua esigenza specifica: ti risponderemo con informazioni precise su accesso, servizi e percorsi.
 
-#### Spiaggia e fonte
+#### Spiaggia e Lounge Pool
 
 **Serve prenotare lettino e ombrellone?**
 
@@ -145,9 +309,9 @@ Consigliamo di scriverci in anticipo, soprattutto nei weekend e in alta stagione
 
 Sì, in spiaggia ci sono ombrelloni e zone d’ombra. Se hai esigenze particolari, indicacele nella richiesta.
 
-**Si può usare solo la fonte?**
+**Si può usare solo la Lounge Pool?**
 
-Sì, puoi inviare una richiesta per la sola fonte. Accesso e disponibilità vengono confermati in base alla data e al periodo.
+Sì, puoi inviare una richiesta per la sola Lounge Pool. Accesso e disponibilità vengono confermati in base alla data e al periodo.
 
 #### Ristorante ed eventi
 
@@ -167,23 +331,31 @@ Sì, matrimoni e cerimonie, compleanni, cene private e incontri di lavoro. Racco
 
 Titolo: Journal — storie da Fregene | SPIRA Beach Club
 
+Descrizione: Il Journal di SPIRA: storie da Fregene, cucina di mare, cultura del Sunset e giornate lente sul lungomare. Appunti dal beach club, senza rumore.
+
 Storie scelte, non riempite: Fregene, la tavola, il Sunset e il modo in cui SPIRA li vive.
 
 ### siteMap — https://ernesto-pro.github.io/spira-preview/mappa-del-sito/
 
 Titolo: Mappa del sito — SPIRA Beach Club Fregene
 
-La mappa completa di SPIRA Beach Club: spiaggia, fonte, ristorante, bar, eventi, Journal e informazioni pratiche, con ogni pagina collegata nelle quattro lingue del sito.
+Descrizione: Mappa del sito SPIRA Beach Club: tutte le pagine pubbliche, le esperienze, il Journal e le versioni in italiano, inglese, francese e spagnolo. Un indice completo.
+
+La mappa completa di SPIRA Beach Club: spiaggia, Lounge Pool, ristorante, bar, eventi, Journal e informazioni pratiche, con ogni pagina collegata nelle quattro lingue del sito.
 
 ### privacy — https://ernesto-pro.github.io/spira-preview/privacy-policy/
 
 Titolo: Privacy — SPIRA Beach Club Fregene
+
+Descrizione: Informativa privacy di SPIRA Beach Club: quali dati raccogliamo con le richieste, come li usiamo, per quanto tempo li conserviamo e come esercitare i tuoi diritti.
 
 Questa informativa spiega quali dati raccogliamo quando ci scrivi o invii una richiesta, perché li trattiamo e come puoi esercitare i tuoi diritti.
 
 ### cookies — https://ernesto-pro.github.io/spira-preview/cookie-policy/
 
 Titolo: Cookie policy — SPIRA Beach Club
+
+Descrizione: Cookie policy di SPIRA Beach Club: cookie tecnici, analytics facoltativi e preferenze. Nessun tracciamento parte senza il tuo consenso, e puoi cambiare idea.
 
 Il sito usa i cookie tecnici necessari e, solo con il tuo consenso, una misurazione aggregata delle visite.
 
@@ -193,7 +365,7 @@ Il sito usa i cookie tecnici necessari e, solo con il tuo consenso, una misurazi
 
 URL: https://ernesto-pro.github.io/spira-preview/journal/a-day-at-spira/ · Pubblicato: 2026-06-12 · Aggiornato: 2026-11-27 · Categoria: experiences
 
-Come cambia il ritmo di una giornata al club: la spiaggia al mattino, la fonte nel pomeriggio, il bar quando la luce scende.
+Come cambia il ritmo di una giornata al club: la spiaggia al mattino, la Lounge Pool nel pomeriggio, il bar quando la luce scende.
 
 #### La mattina
 
@@ -203,7 +375,7 @@ Gli ombrelloni si aprono, il bar prepara il primo caffè. Non c’è un programm
 
 #### Il pomeriggio
 
-Quando il sole sale, il baricentro della giornata si sposta di pochi metri. La fonte aggiunge acqua e freschezza allo spazio, l’ombra della pergola un’altra luce, la cucina comincia a lavorare. Un pranzo leggero, un bagno in mare, poi di nuovo il lettino.
+Quando il sole sale, il baricentro della giornata si sposta di pochi metri. La Lounge Pool aggiunge acqua e freschezza allo spazio, l’ombra della pergola un’altra luce, la cucina comincia a lavorare. Un pranzo leggero, un bagno in mare, poi di nuovo il lettino.
 
 È il momento in cui non serve decidere niente: basta spostarsi e il paesaggio cambia. Chi vuole nuotare, chi preferisce leggere, chi guarda il mare senza fare nulla.
 
@@ -213,7 +385,7 @@ La luce cambia e il club si riorganizza. Il bar prende il centro della scena, la
 
 #### Il ritmo giusto
 
-Non esiste un modo corretto di passare una giornata a SPIRA. Esiste il modo che scegli tu: una spiaggia silenziosa, una fonte, un pranzo lungo, un bicchiere all'aperitivo. Il resto è tempo.
+Non esiste un modo corretto di passare una giornata a SPIRA. Esiste il modo che scegli tu: una spiaggia silenziosa, la Lounge Pool, un pranzo lungo, un bicchiere all'aperitivo. Il resto è tempo.
 
 #### L’arte mediterranea di rallentare
 
@@ -235,7 +407,7 @@ La cultura mediterranea ha sempre inteso il pasto come una conversazione, non co
 
 #### Allenarsi a non avere fretta
 
-Rallentare è una pratica. Si comincia da una cosa: arrivare senza l’ansia di dover fare tutto, scegliere un posto e restarci. Il resto viene dopo. A SPIRA lo spazio è organizzato per questo: spiaggia, fonte, ristorante, aperitivo. Ognuno ha il suo ritmo; il club non ne impone uno.
+Rallentare è una pratica. Si comincia da una cosa: arrivare senza l’ansia di dover fare tutto, scegliere un posto e restarci. Il resto viene dopo. A SPIRA lo spazio è organizzato per questo: spiaggia, Lounge Pool, ristorante, aperitivo. Ognuno ha il suo ritmo; il club non ne impone uno.
 
 #### Fregene oltre la spiaggia: pineta e lungomare
 
@@ -335,19 +507,161 @@ La parte più utile è la conversazione. Raccontare l’occasione, il numero deg
 
 ### home — https://ernesto-pro.github.io/spira-preview/en/
 
-Titolo: Breathe in. You are here.
+Titolo: Summer, in its most beautiful form.
 
-SPIRA Beach Club is in Fregene: beach, fountain, seafood kitchen and shade. You come for a swim, you stay for the Sunset.
+Descrizione: SPIRA is a beach club in Fregene, on the Roman coast: beach, Lounge Pool, Mediterranean cuisine, design and music. A new way to live the sea.
+
+SPIRA is a beach club on the Roman coast, where hospitality, Mediterranean cuisine, design and music come together to create an experience that accompanies every moment of the day. From the first morning swim to the last toast of the evening.
+
+#### The SPIRA Philosophy
+
+The art of living summer.
+
+SPIRA was born from the desire to reinterpret Italian beach culture through a contemporary sensibility.
+
+A place where the beauty of detail meets the ease of being together. Where the sea talks with design, the kitchen tells the Mediterranean and music accompanies the passage from day to evening.
+
+Natural materials, authentic colours, attentive hospitality and an elegance never shown off define the identity of SPIRA.
+
+Not just a destination, but a way of living, meeting and coming back together.
+
+- Sea: The starting point of every experience. A presence that accompanies the whole day.
+- Aesthetics: Materials, shapes and colours designed to create a natural dialogue between architecture and landscape.
+- Conviviality: The pleasure of sharing a table, a toast, a special day.
+- Atmosphere: A balance of hospitality, music and beauty that changes as the hours pass.
+
+> “Summer is not a season. It is a way of feeling.” — SPIRA — The Art of Summer Living
+
+#### Discover the Experience
+
+Every space at SPIRA tells a different way of living summer. From the beach to the Lounge Pool, from the table to the cocktail bar, up to sunset appointments.
+
+- Beach Barefoot, on the Mediterranean. (Beach): Parasols, sunbeds and cabins in a setting designed to live the sea with style and comfort.
+- Lounge Pool Another dimension of summer. (Lounge Pool): An exclusive space where water, design and conviviality meet, a few steps from the sea.
+- Restaurant The Mediterranean, at the table. (Restaurant): A kitchen that celebrates the land, the sea and the Italian pleasure of sharing.
+- Cocktail Bar The art of drinking well. (Cocktail Bar): Cocktails, contemporary interpretations and a selection of wines to discover throughout the day.
+- Sunset When summer changes colour. (Sunset): Music, aperitifs and encounters in the most beautiful light of the day.
+- Private Events Occasions that become memories. (Private Events): A special place to turn into the setting of your most important moments.
+
+#### Your passport
+
+Build your day.
+
+Pick the moments you like. The passport fills up and your day takes shape.
+
+#### Explore SPIRA
+
+Our world, to explore.
+
+Discover the spaces of the beach club and let yourself be inspired by the different experiences that make up the SPIRA universe.
+
+An illustrative representation of the beach club, not to scale. The layout of the spaces is indicative.
+
+- The Beach Sun and comfort. (The sea, the sun): The sea, the sun and the comfort of a beach cared for in every detail.
+- Lounge Pool Water and design. (Water and hospitality): Water, design and hospitality in one of the club’s most representative spaces.
+- The Restaurant Mediterranean culture. (The pleasure of the table): Mediterranean culture through the pleasure of the table.
+- The Cocktail Bar Drinks and music. (The meeting point): The meeting point between a drink, a conversation and music.
+- Private Events Special occasions. (Tailor-made spaces): Spaces to live and interpret for every special occasion.
+
+#### From Day to Night
+
+SPIRA changes through the day, accompanying every moment with a different atmosphere. Five chapters of one story, to live as you wish.
+
+- Morning — The First Light — The morning sea.: The scent of coffee, the light on the sand and the first swim. The start of a day to dedicate to yourself.
+- Lunch — The Mediterranean Table — The pleasure of the table.: Mediterranean flavours, a glass of wine and the pleasure of coming together. Lunch becomes one of the most beautiful moments of the day.
+- Afternoon — Poolside Living — Between water and sun.: A dip in the Lounge Pool, a cocktail, the sun on your skin. The afternoon comes alive among the spaces of the club.
+- Sunset — The Golden Hour — The most awaited hour.: The sky changes colour, the music meets the sea and friends gather. It is the moment when SPIRA reveals another side of its identity.
+- Evening — After Sunset — The beauty of staying.: The light of the lanterns, a set table, new encounters and a final toast. Because the most beautiful days deserve to last a little longer.
+
+#### The Mediterranean Table
+
+The sea is our favourite ingredient.
+
+SPIRA’s kitchen is born from the meeting of Italian tradition, Mediterranean culture and contemporary research.
+
+The catch, the seasonality of ingredients and respect for authentic flavours inspire a proposal designed to be shared, between great classics and new interpretations.
+
+A restaurant by the sea where every detail, from the mise en place to the wine selection, helps tell our idea of hospitality.
+
+- From the sea: The catch and the flavours of the coast, interpreted through cooking that values the ingredient.
+- From the land: The richness of the Mediterranean, with seasonal vegetables, herbs and local ingredients.
+- Sweetness: The finale of a gastronomic experience that meets memory, tradition and creativity.
+- The cellar: A selection of wines designed to accompany the kitchen and the different moments of the day.
+
+The menu changes with the season and the catch. For allergies and intolerances, talk to us.
+
+#### The Golden Hour
+
+See you at sunset.
+
+There is a moment when the sea meets the sky, the music changes and the day leaves room for the evening.
+
+It is the Sunset at SPIRA.
+
+An appointment to live among cocktails, aperitifs, music and the pleasure of coming together. An atmosphere that celebrates the Mediterranean culture of being together, with the horizon as its natural stage.
+
+- Aperitivo: Flavours to share, glasses to bring together and the most beautiful light of the day.
+- Mixology: Iconic cocktails and contemporary interpretations, inspired by the scents and colours of the Mediterranean.
+- Music: Music selections, DJ sets and special appointments that accompany the identity of the club.
+- People: Encounters, friendships and new connections. Because people are what make a place special.
+
+Special evenings are announced on our channels. For a table, write to us.
+
+#### Private Events & Celebrations
+
+The most beautiful occasions deserve a special place.
+
+There are moments that deserve to be lived differently.
+
+SPIRA offers distinctive spaces, Mediterranean cuisine and personalised hospitality to shape private events, celebrations and corporate gatherings.
+
+Every project begins with listening and develops through care for the spaces, the food, the setting and the entertainment.
+
+- Weddings & Ceremonies: Celebrations by the sea, in a Mediterranean setting with a contemporary character.
+- Private Dining: Private lunches and dinners, with dedicated menus and personalised atmospheres.
+- Corporate Events: Presentations, company meetings, brand experiences and networking occasions.
+- Private Parties: Birthdays, anniversaries and special parties, designed around the personality of the guest of honour.
+
+We do not publish a fixed calendar: every request is reviewed according to availability.
+
+#### Find Us
+
+On the Fregene coast, SPIRA interprets one of the most iconic seaside destinations of the Roman coast through a new concept of beach club.
+
+A few kilometres from the capital and Fiumicino airport, a place to rediscover the pleasure of the Italian summer.
+
+- Locality: Fregene · Rome · Italy
+- Region: Lazio
+- Sea: Tyrrhenian Sea
+- Airport: Fiumicino
+
+#### Your SPIRA Experience
+
+Summer is waiting.
+
+Choose how to live SPIRA. Our team will be available to guide you in choosing the experience best suited to your needs.
+
+Your booking will be confirmed by our team subject to availability.
+
+- Beach: Book your spot on the beach or discover our seasonal packages.
+- Lounge Pool: Discover access and dedicated experiences.
+- Restaurant: Reserve your table and discover our Mediterranean kitchen.
+- Sunset: Live the SPIRA sunset and book your aperitivo.
+- Private Events: Tell us your occasion and we will build your experience together.
 
 ### Beach — https://ernesto-pro.github.io/spira-preview/en/beach/
 
 Titolo: Equipped beach in Fregene — sunbeds and parasols | SPIRA
 
+Descrizione: The equipped beach at SPIRA in Fregene, near Rome: sunbeds, parasols, cabins and shade by the sea. See how the day works and send your request.
+
 SPIRA’s beach is a wide, quiet space where the sea stays in front and everything else can wait. A sunbed, a parasol and the day finding its own pace.
 
-### Fountain — https://ernesto-pro.github.io/spira-preview/en/fountain/
+### Lounge Pool — https://ernesto-pro.github.io/spira-preview/en/lounge-pool/
 
-Titolo: La Fonte in Fregene — water and shade | SPIRA Beach Club
+Titolo: Lounge Pool in Fregene — water and shade | SPIRA Beach Club
+
+Descrizione: Lounge Pool at SPIRA in Fregene: water, shade and sunbeds in a quiet corner a few steps from the beach. Another pace for the afternoon, near Rome.
 
 Another idea of the afternoon: water, shade and a sunbed that stays yours, with the sea still setting the horizon.
 
@@ -355,17 +669,23 @@ Another idea of the afternoon: water, shade and a sunbed that stays yours, with 
 
 Titolo: Seaside restaurant in Fregene — seafood | SPIRA Beach Club
 
+Descrizione: Seaside restaurant in Fregene: Mediterranean cooking, the day’s catch, lunch on the terrace and dinner a few steps from the water. Send your request to SPIRA.
+
 A Mediterranean kitchen that begins with the catch and the vegetables of the coast. Few dishes, chosen well, with the sea in front and time on your side.
 
-### Bar — https://ernesto-pro.github.io/spira-preview/en/bar/
+### Cocktail Bar — https://ernesto-pro.github.io/spira-preview/en/bar/
 
 Titolo: Cocktail bar in Fregene — drinks and wine | SPIRA
 
+Descrizione: SPIRA’s cocktail bar in Fregene: classics, house drinks and wines between the beach and the Sunset aperitivo. An unhurried counter, metres from the sea.
+
 The bar is where the day changes pace. Cocktails, Lazio wines and a counter where you are happy to stop, with the sea a few metres away.
 
-### Aperitivo — https://ernesto-pro.github.io/spira-preview/en/sunset-aperitivo/
+### Sunset — https://ernesto-pro.github.io/spira-preview/en/sunset-aperitivo/
 
 Titolo: Sunset aperitivo in Fregene — SPIRA Beach Club
+
+Descrizione: Seaside aperitivo in Fregene, near Rome: cocktails, a terrace and the Sunset in front of you. Come for a drink or stay for dinner. Send your request.
 
 The moment when the sea calms, the terrace fills and the day finds its ending. At SPIRA the sunset is not a show: it is an invitation.
 
@@ -373,23 +693,31 @@ The moment when the sea calms, the terrace fills and the day finds its ending. A
 
 Titolo: Events in Fregene — evenings and dates | SPIRA
 
+Descrizione: SPIRA’s events in Fregene, near Rome: evenings, music and dates by the sea. The calendar publishes confirmed dates only. See what happens at the club.
+
 An evening, a meeting, a date to mark. SPIRA events are published only when they are confirmed: no invented dates, no provisional programmes.
 
-### Private events — https://ernesto-pro.github.io/spira-preview/en/private-events/
+### Private Events — https://ernesto-pro.github.io/spira-preview/en/private-events/
 
 Titolo: Seaside event venue near Rome — SPIRA Fregene
 
-Intimate weddings, birthdays, private dinners and work gatherings. SPIRA offers the terrace, the beach and the fountain, with a kitchen that adapts to the occasion.
+Descrizione: A seaside venue for events near Rome: private parties, weddings and company evenings in Fregene, with beach, kitchen and terrace. Tell SPIRA your idea.
+
+Intimate weddings, birthdays, private dinners and work gatherings. SPIRA offers the terrace, the beach and the Lounge Pool, with a kitchen that adapts to the occasion.
 
 ### Experiences — https://ernesto-pro.github.io/spira-preview/en/experiences/
 
 Titolo: Beach club experiences in Fregene — what to do | SPIRA
 
-SPIRA is not one thing: it is a day that changes rhythm. Beach, fountain, table, bar, Sunset and events, all in the same place.
+Descrizione: Beach club experiences in Fregene: beach, Lounge Pool, restaurant, bar, Sunset and events. Choose how to spend the day and send one request to SPIRA.
+
+SPIRA is not one thing: it is a day that changes rhythm. Beach, Lounge Pool, table, bar, Sunset and events, all in the same place.
 
 ### Fregene — https://ernesto-pro.github.io/spira-preview/en/fregene/
 
 Titolo: Fregene: a guide to the beach and the sea | SPIRA
+
+Descrizione: Fregene, between Rome and the sea: beach, pinewood, seafront and how to spend a day on this stretch of coast. The SPIRA Beach Club guide.
 
 Fregene is a strip of coast north of Rome, between pinewood, sand and sea. A place that lives in summer and keeps, out of season, a rhythm of its own.
 
@@ -397,11 +725,15 @@ Fregene is a strip of coast north of Rome, between pinewood, sand and sea. A pla
 
 Titolo: How to get to Fregene from Rome and Fiumicino | SPIRA
 
+Descrizione: How to get to Fregene from Rome, Fiumicino and the airport: car, train and bus, times and parking. Practical directions from SPIRA Beach Club.
+
 Fregene can be reached from Rome, from Fiumicino and from the main roads of the coast. Here are the practical directions to SPIRA.
 
 ### book — https://ernesto-pro.github.io/spira-preview/en/book/
 
 Titolo: Beach club booking in Fregene — request | SPIRA
+
+Descrizione: Beach club booking in Fregene: send your request for the beach, Lounge Pool, the restaurant or an event. We reply with availability and details, no payment.
 
 Choose what interests you and tell us when you would like to come. We will reply with availability, details and the best way to organise the day.
 
@@ -409,11 +741,15 @@ Choose what interests you and tell us when you would like to come. We will reply
 
 Titolo: Contact — SPIRA Beach Club in Fregene
 
+Descrizione: Contact SPIRA Beach Club in Fregene: email, phone and Instagram, the address on the seafront and how we reply to requests. Write to us for information.
+
 For a booking, a question or an event: write to us. We read every request and reply with precise information.
 
 ### faq — https://ernesto-pro.github.io/spira-preview/en/faq/
 
 Titolo: Frequently asked questions about the Fregene club | SPIRA
+
+Descrizione: Frequently asked questions about the Fregene beach club: beach, sunbeds, restaurant, children, events and requests. SPIRA’s answers before you arrive.
 
 The questions we receive most often, with verified answers. If you cannot find what you are looking for, write to us: we update this page.
 
@@ -429,13 +765,13 @@ Write to us as soon as possible with the new date. We do our best to move the re
 
 **Are children welcome?**
 
-Yes. On the beach and at the fountain we ask for adult supervision, especially near the water. Tell us any needs in the request.
+Yes. On the beach and at the Lounge Pool we ask for adult supervision, especially near the water. Tell us any needs in the request.
 
 **Is the club accessible?**
 
 We are confirming accessibility details with the club. Write to us with your specific needs and we will reply with precise information on access, facilities and routes.
 
-#### Beach and fountain
+#### Beach and Lounge Pool
 
 **Do I need to book a sunbed and parasol?**
 
@@ -445,9 +781,9 @@ We recommend writing in advance, especially at weekends and in high season. We c
 
 Yes, the beach has parasols and shaded areas. If you have particular needs, tell us in the request.
 
-**Can I use only the fountain?**
+**Can I use only the Lounge Pool?**
 
-Yes, you can send a request for the fountain alone. Access and availability are confirmed according to the date and period.
+Yes, you can send a request for the Lounge Pool alone. Access and availability are confirmed according to the date and period.
 
 #### Restaurant and events
 
@@ -467,23 +803,31 @@ Yes: intimate weddings, birthdays, private dinners and work gatherings. Tell us 
 
 Titolo: Journal — stories from Fregene | SPIRA Beach Club
 
+Descrizione: The SPIRA Journal: stories from Fregene, seafood cooking, Sunset culture and slow days on the seafront. Notes from the beach club, without noise.
+
 Chosen stories, not filler: the Fregene, the table, the sunset and the way SPIRA lives them.
 
 ### siteMap — https://ernesto-pro.github.io/spira-preview/en/site-map/
 
 Titolo: Site map — SPIRA Beach Club Fregene
 
-The complete map of SPIRA Beach Club: beach, fountain, restaurant, bar, events, Journal and practical information, with every page linked across the site’s four languages.
+Descrizione: SPIRA Beach Club site map: every public page, the experiences, the Journal and the Italian, English, French and Spanish versions. A complete index.
+
+The complete map of SPIRA Beach Club: beach, Lounge Pool, restaurant, bar, events, Journal and practical information, with every page linked across the site’s four languages.
 
 ### privacy — https://ernesto-pro.github.io/spira-preview/en/privacy-policy/
 
 Titolo: Privacy notice — SPIRA Beach Club Fregene
+
+Descrizione: SPIRA Beach Club privacy notice: what data we collect with requests, how we use it, how long we keep it and how to exercise your rights.
 
 This notice explains what data we collect when you write to us or send a request, why we process it and how you can exercise your rights.
 
 ### cookies — https://ernesto-pro.github.io/spira-preview/en/cookie-policy/
 
 Titolo: Cookie policy — SPIRA Beach Club Fregene
+
+Descrizione: SPIRA Beach Club cookie policy: technical cookies, optional analytics and your preferences. Nothing is tracked before you consent, and you can change your mind.
 
 The site uses the technical cookies it needs and, only with your consent, aggregate visit measurement.
 
@@ -493,7 +837,7 @@ The site uses the technical cookies it needs and, only with your consent, aggreg
 
 URL: https://ernesto-pro.github.io/spira-preview/en/journal/a-day-at-spira/ · Pubblicato: 2026-06-12 · Aggiornato: 2026-11-27 · Categoria: experiences
 
-How the rhythm of a day at the club changes: the beach in the morning, the fountain in the afternoon, the bar as the light falls.
+How the rhythm of a day at the club changes: the beach in the morning, the Lounge Pool in the afternoon, the bar as the light falls.
 
 #### Morning
 
@@ -503,7 +847,7 @@ Umbrellas open, the bar makes the first coffee. There is no schedule to follow: 
 
 #### Afternoon
 
-As the sun rises, the centre of the day moves a few metres. The fountain adds water and freshness to the space, the shade of the pergola another light, the kitchen begins to work. A light lunch, a swim in the sea, then the sunbed again.
+As the sun rises, the centre of the day moves a few metres. The Lounge Pool adds water and freshness to the space, the shade of the pergola another light, the kitchen begins to work. A light lunch, a swim in the sea, then the sunbed again.
 
 It is the moment when nothing needs deciding: you move and the landscape changes. Some swim, some read, some simply look at the sea.
 
@@ -513,7 +857,7 @@ The light changes and the club rearranges itself. The bar takes the centre, the 
 
 #### The right pace
 
-There is no correct way to spend a day at SPIRA. There is the way you choose: a quiet beach, a fountain, a long lunch, a drink at the sunset aperitivo. The rest is time.
+There is no correct way to spend a day at SPIRA. There is the way you choose: a quiet beach, the Lounge Pool, a long lunch, a drink at the sunset aperitivo. The rest is time.
 
 #### The Mediterranean art of slowing down
 
@@ -535,7 +879,7 @@ Mediterranean culture has always treated a meal as a conversation, not as a paus
 
 #### Practising without hurry
 
-Slowing down is a practice. It starts with one thing: arriving without the anxiety of having to do everything, choosing a place and staying there. The rest follows. At SPIRA the space is arranged for this: beach, fountain, restaurant, sunset aperitivo. Everyone has their own pace; the club does not impose one.
+Slowing down is a practice. It starts with one thing: arriving without the anxiety of having to do everything, choosing a place and staying there. The rest follows. At SPIRA the space is arranged for this: beach, Lounge Pool, restaurant, sunset aperitivo. Everyone has their own pace; the club does not impose one.
 
 #### Fregene beyond the beach: pinewood and seafront
 
@@ -635,19 +979,161 @@ The most useful part is the conversation. Describing the occasion, the number of
 
 ### home — https://ernesto-pro.github.io/spira-preview/fr/
 
-Titolo: Respirez. Vous êtes arrivé.
+Titolo: L’été, dans sa plus belle forme.
 
-SPIRA Beach Club se trouve à Fregene : plage, fontaine, cuisine de la mer et ombre. On vient pour un bain, on reste pour le Sunset.
+Descrizione: SPIRA est un beach club à Fregene, sur la côte romaine : plage, Lounge Pool, cuisine méditerranéenne, design et musique. Une nouvelle façon de vivre la mer.
 
-### Plage — https://ernesto-pro.github.io/spira-preview/fr/plage/
+SPIRA est un beach club sur la côte romaine, où hospitalité, cuisine méditerranéenne, design et musique se rencontrent pour créer une expérience qui accompagne chaque moment de la journée. Du premier bain du matin au dernier toast du soir.
+
+#### The SPIRA Philosophy
+
+L’art de vivre l’été.
+
+SPIRA naît du désir de réinterpréter la culture balnéaire italienne à travers une sensibilité contemporaine.
+
+Un lieu où la beauté des détails rencontre la naturel de être ensemble. Où la mer dialogue avec le design, la cuisine raconte la Méditerranée et la musique accompagne le passage du jour au soir.
+
+Des matériaux naturels, des couleurs authentiques, une hospitalité attentive et une élégance jamais ostentatoire définissent l’identité de SPIRA.
+
+Non seulement une destination, mais une façon de vivre, de se rencontrer et de se retrouver.
+
+- Mer: Le point de départ de chaque expérience. Une présence qui accompagne toute la journée.
+- Esthétique: Des matériaux, des formes et des couleurs pensés pour créer un dialogue naturel entre architecture et paysage.
+- Convivialité: Le plaisir de partager une table, un toast, une journée spéciale.
+- Atmosphère: Un équilibre entre hospitalité, musique et beauté, qui se transforme au fil des heures.
+
+> « L’été n’est pas une saison. C’est une façon de se sentir. » — SPIRA — The Art of Summer Living
+
+#### Discover the Experience
+
+Chaque espace de SPIRA raconte une façon différente de vivre l’été. De la plage au Lounge Pool, de la table au cocktail bar, jusqu’aux rendez-vous au coucher du soleil.
+
+- Beach Pieds nus, sur la Méditerranée. (Plage): Parasols, transats et cabines dans un environnement pensé pour vivre la mer avec style et confort.
+- Lounge Pool Une autre dimension de l’été. (Lounge Pool): Un espace exclusif où l’eau, le design et la convivialité se rencontrent, à quelques pas de la mer.
+- Restaurant La Méditerranée, à table. (Restaurant): Une cuisine qui célèbre le terroir, la mer et le plaisir italien du partage.
+- Cocktail Bar L’art de bien boire. (Cocktail Bar): Cocktails, interprétations contemporaines et une sélection de vins à découvrir tout au long de la journée.
+- Sunset Quand l’été change de couleur. (Sunset): Musique, apéritifs et rencontres dans la plus belle lumière de la journée.
+- Private Events Des occasions qui deviennent des souvenirs. (Événements privés): Un lieu spécial à transformer en décor de vos moments les plus importants.
+
+#### Votre passeport
+
+Composez votre journée.
+
+Choisissez les moments qui vous plaisent. Le passeport se remplit, votre journée prend forme.
+
+#### Explore SPIRA
+
+Notre univers, à explorer.
+
+Découvrez les espaces du beach club et laissez-vous inspirer par les différentes expériences qui composent l’univers SPIRA.
+
+Représentation illustrative du beach club, non à l’échelle. La disposition des espaces est indicative.
+
+- The Beach Soleil et confort. (La mer, le soleil): La mer, le soleil et le confort d’une plage soignée dans chaque détail.
+- Lounge Pool Eau et design. (Eau et hospitalité): Eau, design et hospitalité dans l’un des espaces les plus représentatifs du club.
+- The Restaurant Culture méditerranéenne. (Le plaisir de la table): La culture méditerranéenne à travers le plaisir de la table.
+- The Cocktail Bar Drinks et musique. (Le point de rencontre): Le point de rencontre entre un verre, une conversation et la musique.
+- Private Events Occasions spéciales. (Espaces sur mesure): Des espaces à vivre et à interpréter pour chaque occasion spéciale.
+
+#### From Day to Night
+
+SPIRA se transforme au fil de la journée, accompagnant chaque moment d’une atmosphère différente. Cinq chapitres d’une même histoire, à vivre comme vous le souhaitez.
+
+- Matin — The First Light — La mer du matin.: Le parfum du café, la lumière sur le sable et le premier bain. Le début d’une journée à consacrer à soi-même.
+- Déjeuner — The Mediterranean Table — Le plaisir de la table.: Saveurs méditerranéennes, un verre de vin et le plaisir de se retrouver. Le déjeuner devient l’un des plus beaux moments de la journée.
+- Après-midi — Poolside Living — Entre eau et soleil.: Un plongeon dans le Lounge Pool, un cocktail, le soleil sur la peau. L’après-midi prend vie parmi les espaces du club.
+- Coucher du soleil — The Golden Hour — L’heure la plus attendue.: Le ciel change de couleur, la musique rencontre la mer et les amis se retrouvent. C’est le moment où SPIRA révèle une autre facette de son identité.
+- Soir — After Sunset — La beauté de rester.: La lumière des lanternes, une table dressée, de nouvelles rencontres et un dernier toast. Parce que les plus belles journées méritent de durer un peu plus longtemps.
+
+#### The Mediterranean Table
+
+La mer est notre ingrédient préféré.
+
+La cuisine de SPIRA naît de la rencontre entre tradition italienne, culture méditerranéenne et recherche contemporaine.
+
+La pêche, la saisonnalité des produits et le respect des saveurs authentiques inspirent une proposition pensée pour être partagée, entre grands classiques et nouvelles interprétations.
+
+Un restaurant face à la mer où chaque détail, de la mise en place à la sélection des vins, contribue à raconter notre idée de l’hospitalité.
+
+- De la mer: La pêche et les saveurs de la côte, interprétées par une cuisine qui valorise le produit.
+- De la terre: La richesse de la Méditerranée, entre légumes de saison, herbes aromatiques et produits du terroir.
+- La douceur: La finale d’une expérience gastronomique qui rencontre souvenirs, tradition et créativité.
+- La cave: Une sélection de vins pensée pour accompagner la cuisine et les différents moments de la journée.
+
+La carte change avec la saison et la pêche. Pour les allergies et intolérances, parlez-nous-en.
+
+#### The Golden Hour
+
+On se retrouve au coucher du soleil.
+
+Il y a un moment où la mer rencontre le ciel, la musique change et la journée laisse place au soir.
+
+C’est le Sunset de SPIRA.
+
+Un rendez-vous à vivre entre cocktails, apéritifs, musique et plaisir de se retrouver. Une atmosphère qui célèbre la culture méditerranéenne du vivre ensemble, avec l’horizon pour décor naturel.
+
+- Apéritif: Des saveurs à partager, des verres à faire se rencontrer et la plus belle lumière de la journée.
+- Mixology: Cocktails iconiques et interprétations contemporaines, inspirés des parfums et des couleurs de la Méditerranée.
+- Music: Sélections musicales, DJ sets et rendez-vous spéciaux qui accompagnent l’identité du club.
+- People: Rencontres, amitiés et nouvelles connaissances. Parce que ce sont les personnes qui rendent un lieu spécial.
+
+Les soirées spéciales sont annoncées sur nos canaux. Pour une table, écrivez-nous.
+
+#### Private Events & Celebrations
+
+Les plus belles occasions méritent un lieu spécial.
+
+Il y a des moments qui méritent d’être vécus différemment.
+
+SPIRA offre des espaces distinctifs, une cuisine méditerranéenne et une hospitalité personnalisée pour donner forme à des événements privés, des célébrations et des rencontres d’entreprise.
+
+Chaque projet naît de l’écoute et se développe à travers le soin des espaces, de la proposition gastronomique, des mises en scène et du divertissement.
+
+- Weddings & Ceremonies: Célébrations face à la mer, dans un cadre méditerranéen au caractère contemporain.
+- Private Dining: Déjeuners et dîners privés, avec des propositions gastronomiques dédiées et des atmosphères personnalisées.
+- Corporate Events: Présentations, rencontres d’entreprise, brand experience et occasions de networking.
+- Private Parties: Anniversaires et fêtes spéciales, conçus autour de la personnalité de celui qui les célèbre.
+
+Nous ne publions pas de calendrier fixe : chaque demande est étudiée selon les disponibilités.
+
+#### Find Us
+
+Sur le littoral de Fregene, SPIRA interprète l’une des destinations balnéaires les plus emblématiques de la côte romaine à travers un nouveau concept de beach club.
+
+À quelques kilomètres de la capitale et de l’aéroport de Fiumicino, un lieu où retrouver le plaisir de l’été italien.
+
+- Localité: Fregene · Rome · Italie
+- Région: Latium
+- Mer: Mer Tyrrhénienne
+- Aéroport: Fiumicino
+
+#### Your SPIRA Experience
+
+L’été vous attend.
+
+Choisissez comment vivre SPIRA. Notre équipe sera à votre disposition pour vous accompagner dans le choix de l’expérience la plus adaptée à vos envies.
+
+La réservation sera confirmée par notre équipe selon les disponibilités.
+
+- Beach: Réservez votre emplacement sur la plage ou découvrez nos formules saisonnières.
+- Lounge Pool: Découvrez les modalités d’accès et les expériences dédiées.
+- Restaurant: Réservez votre table et découvrez notre cuisine méditerranéenne.
+- Sunset: Vivez le coucher du soleil de SPIRA et réservez votre apéritif.
+- Private Events: Racontez-nous votre occasion et nous construirons ensemble votre expérience.
+
+### Beach — https://ernesto-pro.github.io/spira-preview/fr/plage/
 
 Titolo: Plage aménagée à Fregene — transats et parasols | SPIRA
 
+Descrizione: La plage aménagée de SPIRA à Fregene, près de Rome : transats, parasols, cabines et ombre au bord de la mer. Découvrez la journée et envoyez votre demande.
+
 La plage de SPIRA est un espace large et silencieux, où la mer reste devant et tout le reste peut attendre. Un transat, un parasol et la journée qui trouve son rythme.
 
-### Fontaine — https://ernesto-pro.github.io/spira-preview/fr/fontaine/
+### Lounge Pool — https://ernesto-pro.github.io/spira-preview/fr/lounge-pool/
 
-Titolo: La Fonte à Fregene — eau et ombre | SPIRA Beach Club
+Titolo: Lounge Pool à Fregene — eau et ombre | SPIRA Beach Club
+
+Descrizione: Lounge Pool de SPIRA à Fregene : eau, ombre et transats dans un coin tranquille à quelques pas de la plage. Un autre rythme pour l’après-midi, près de Rome.
 
 Une autre idée de l’après-midi : de l’eau, de l’ombre et un transat qui reste le vôtre, avec la mer qui continue de faire l’horizon.
 
@@ -655,41 +1141,55 @@ Une autre idée de l’après-midi : de l’eau, de l’ombre et un transat qui 
 
 Titolo: Restaurant en bord de mer à Fregene — SPIRA Beach Club
 
+Descrizione: Restaurant en bord de mer à Fregene : cuisine méditerranéenne, pêche du jour, déjeuner en terrasse et dîner à quelques pas de l’eau. Envoyez votre demande.
+
 Une cuisine méditerranéenne qui part de la pêche et des légumes de la région. Peu de plats, bien choisis, avec la mer devant et le temps de votre côté.
 
-### Bar — https://ernesto-pro.github.io/spira-preview/fr/bar/
+### Cocktail Bar — https://ernesto-pro.github.io/spira-preview/fr/bar/
 
 Titolo: Bar à cocktails à Fregene — SPIRA Beach Club
 
+Descrizione: Le bar à cocktails de SPIRA à Fregene : classiques, créations maison et vins, entre la plage et l’apéritif au Sunset. Un comptoir sans hâte, près de la mer.
+
 Le bar est le lieu où la journée change de rythme. Cocktails, vins et un comptoir où l’on s’arrête volontiers, avec la mer à quelques mètres.
 
-### Apéritif — https://ernesto-pro.github.io/spira-preview/fr/aperitif/
+### Sunset — https://ernesto-pro.github.io/spira-preview/fr/aperitif/
 
 Titolo: Apéritif au Sunset à Fregene — SPIRA
 
+Descrizione: L’apéritif en bord de mer à Fregene, près de Rome : cocktails, terrasse et Sunset devant vous. Venez pour un verre ou restez dîner. Envoyez votre demande.
+
 Le moment où la mer se calme, la terrasse se remplit et la journée trouve son final. À SPIRA, le Sunset n’est pas un spectacle : c’est une invitation.
 
-### Événements — https://ernesto-pro.github.io/spira-preview/fr/evenements/
+### Events — https://ernesto-pro.github.io/spira-preview/fr/evenements/
 
 Titolo: Événements à Fregene — soirées et dates | SPIRA
 
+Descrizione: Les événements de SPIRA à Fregene, près de Rome : soirées, musique et rendez-vous au bord de la mer. Le calendrier ne publie que les dates confirmées.
+
 Une soirée, une rencontre, une date à retenir. Les événements de SPIRA sont publiés seulement lorsqu’ils sont confirmés : pas de dates inventées, pas de programmes provisoires.
 
-### Événements privés — https://ernesto-pro.github.io/spira-preview/fr/evenements-prives/
+### Private Events — https://ernesto-pro.github.io/spira-preview/fr/evenements-prives/
 
 Titolo: Lieu d’événements en bord de mer près de Rome — SPIRA
 
-Mariages intimes, anniversaires, dîners privés et rencontres professionnelles. SPIRA met à disposition la terrasse, la plage et la fontaine, avec une cuisine qui s’adapte à l’occasion.
+Descrizione: Un lieu pour vos événements en bord de mer près de Rome : fêtes privées, mariages et soirées d’entreprise à Fregene, avec plage, cuisine et terrasse.
 
-### Expériences — https://ernesto-pro.github.io/spira-preview/fr/experiences/
+Mariages intimes, anniversaires, dîners privés et rencontres professionnelles. SPIRA met à disposition la terrasse, la plage et le Lounge Pool, avec une cuisine qui s’adapte à l’occasion.
+
+### Experiences — https://ernesto-pro.github.io/spira-preview/fr/experiences/
 
 Titolo: Expériences au beach club à Fregene — SPIRA
 
-SPIRA n’est pas une seule chose : c’est une journée qui change de rythme. Plage, fontaine, table, bar, Sunset et événements, au même endroit.
+Descrizione: Expériences au beach club à Fregene : plage, Le Lounge Pool, restaurant, bar, Sunset et événements. Choisissez votre journée et envoyez une seule demande à SPIRA.
+
+SPIRA n’est pas une seule chose : c’est une journée qui change de rythme. Plage, Lounge Pool, table, bar, Sunset et événements, au même endroit.
 
 ### Fregene — https://ernesto-pro.github.io/spira-preview/fr/fregene/
 
 Titolo: Fregene : guide de la plage et de la mer | SPIRA
+
+Descrizione: Fregene, entre Rome et la mer : plage, pinède, front de mer et comment passer une journée sur cette côte. Le guide de SPIRA Beach Club.
 
 Fregene est une bande de côte au nord de Rome, entre pinède, sable et mer. Un lieu qui vit en été et garde, hors saison, un rythme bien à lui.
 
@@ -697,11 +1197,15 @@ Fregene est une bande de côte au nord de Rome, entre pinède, sable et mer. Un 
 
 Titolo: Comment rejoindre Fregene depuis Rome | SPIRA
 
+Descrizione: Comment rejoindre Fregene depuis Rome, Fiumicino et l’aéroport : voiture, train et bus, temps de trajet et stationnement. Les indications de SPIRA Beach Club.
+
 Fregene est accessible depuis Rome, depuis Fiumicino et depuis les principales routes de la région. Voici les indications pratiques pour rejoindre SPIRA.
 
 ### book — https://ernesto-pro.github.io/spira-preview/fr/reserver/
 
 Titolo: Réservation beach club à Fregene — demande | SPIRA
+
+Descrizione: Réservation beach club à Fregene : envoyez votre demande pour la plage, Le Lounge Pool, le restaurant ou un événement. Nous répondons avec les disponibilités.
 
 Choisissez ce qui vous intéresse et dites-nous quand vous souhaitez venir. Nous répondrons avec les disponibilités, les détails et la meilleure façon d’organiser la journée.
 
@@ -709,11 +1213,15 @@ Choisissez ce qui vous intéresse et dites-nous quand vous souhaitez venir. Nous
 
 Titolo: Contact — SPIRA Beach Club à Fregene
 
+Descrizione: Contactez SPIRA Beach Club à Fregene : e-mail, téléphone et Instagram, l’adresse sur le front de mer et notre réponse aux demandes. Écrivez-nous.
+
 Pour une réservation, une question ou un événement : écrivez-nous. Nous lisons toutes les demandes et répondons avec des informations précises.
 
 ### faq — https://ernesto-pro.github.io/spira-preview/fr/faq/
 
 Titolo: Questions fréquentes sur le beach club à Fregene | SPIRA
+
+Descrizione: Questions fréquentes sur le beach club à Fregene : plage, transats, restaurant, enfants, événements et demandes. Les réponses de SPIRA avant d’arriver.
 
 Les questions que nous recevons le plus souvent, avec des réponses vérifiées. Si vous ne trouvez pas ce que vous cherchez, écrivez-nous : nous mettons cette page à jour.
 
@@ -729,13 +1237,13 @@ Vous envoyez une demande avec la date, le nombre d’invités et le type d’exp
 
 **Les enfants sont-ils les bienvenus ?**
 
-Oui. Sur la plage et à la fontaine, nous demandons la surveillance d’un adulte, surtout près de l’eau. Signalez-nous tout besoin dans la demande.
+Oui. Sur la plage et au Lounge Pool, nous demandons la surveillance d’un adulte, surtout près de l’eau. Signalez-nous tout besoin dans la demande.
 
 **Le club est-il accessible ?**
 
 Nous vérifions les détails d’accessibilité avec le club. Écrivez-nous en précisant vos besoins : nous vous répondrons avec des informations précises sur l’accès, les services et les parcours.
 
-#### Plage et fontaine
+#### Plage et Lounge Pool
 
 **Faut-il réserver un transat et un parasol ?**
 
@@ -745,9 +1253,9 @@ Nous conseillons d’écrire à l’avance, surtout le week-end et en haute sais
 
 Oui, la plage dispose de parasols et de zones d’ombre. Si vous avez des besoins particuliers, indiquez-les dans la demande.
 
-**Peut-on utiliser seulement la fontaine ?**
+**Peut-on utiliser seulement le Lounge Pool ?**
 
-Oui, vous pouvez envoyer une demande pour la fontaine seule. L’accès et la disponibilité sont confirmés selon la date et la période.
+Oui, vous pouvez envoyer une demande pour le Lounge Pool seule. L’accès et la disponibilité sont confirmés selon la date et la période.
 
 #### Restaurant et événements
 
@@ -767,23 +1275,31 @@ Oui : mariages intimes, anniversaires, dîners privés et rencontres professionn
 
 Titolo: Journal — histoires de Fregene | SPIRA Beach Club
 
+Descrizione: Le Journal de SPIRA : histoires de Fregene, cuisine de la mer, culture du Sunset et journées lentes sur le front de mer. Des notes du beach club.
+
 Des histoires choisies, jamais du remplissage : Fregene, la table, le Sunset et la façon dont SPIRA les vit.
 
 ### siteMap — https://ernesto-pro.github.io/spira-preview/fr/plan-du-site/
 
 Titolo: Plan du site — SPIRA Beach Club Fregene
 
-Le plan complet de SPIRA Beach Club : plage, fontaine, restaurant, bar, événements, Journal et informations pratiques, avec chaque page reliée dans les quatre langues du site.
+Descrizione: Plan du site SPIRA Beach Club : toutes les pages publiques, les expériences, le Journal et les versions italienne, anglaise, française et espagnole.
+
+Le plan complet de SPIRA Beach Club : plage, Lounge Pool, restaurant, bar, événements, Journal et informations pratiques, avec chaque page reliée dans les quatre langues du site.
 
 ### privacy — https://ernesto-pro.github.io/spira-preview/fr/politique-de-confidentialite/
 
 Titolo: Confidentialité — SPIRA Beach Club Fregene
+
+Descrizione: Politique de confidentialité de SPIRA Beach Club : données collectées avec les demandes, usage, durée de conservation et exercice de vos droits.
 
 Cette politique explique quelles données nous collectons lorsque vous nous écrivez ou envoyez une demande, pourquoi nous les traitons et comment exercer vos droits.
 
 ### cookies — https://ernesto-pro.github.io/spira-preview/fr/politique-cookies/
 
 Titolo: Cookies — SPIRA Beach Club
+
+Descrizione: Politique cookies de SPIRA Beach Club : cookies techniques, mesure d’audience facultative et préférences. Aucun suivi sans votre accord, et vous pouvez changer d’avis.
 
 Le site utilise les cookies techniques nécessaires et, uniquement avec votre consentement, une mesure agrégée des visites.
 
@@ -793,7 +1309,7 @@ Le site utilise les cookies techniques nécessaires et, uniquement avec votre co
 
 URL: https://ernesto-pro.github.io/spira-preview/fr/journal/a-day-at-spira/ · Pubblicato: 2026-06-12 · Aggiornato: 2026-11-27 · Categoria: experiences
 
-Comment le rythme d’une journée au club change : la plage le matin, la fontaine l’après-midi, le bar quand la lumière baisse.
+Comment le rythme d’une journée au club change : la plage le matin, le Lounge Pool l’après-midi, le bar quand la lumière baisse.
 
 #### Le matin
 
@@ -803,7 +1319,7 @@ Les parasols s’ouvrent, le bar prépare le premier café. Il n’y a pas de pr
 
 #### L’après-midi
 
-Quand le soleil monte, le centre de la journée se déplace de quelques mètres. La fontaine ajoute de l’eau et de la fraîcheur à l’espace, l’ombre de la pergola une autre lumière, la cuisine commence à travailler. Un déjeuner léger, un bain de mer, puis de nouveau le transat.
+Quand le soleil monte, le centre de la journée se déplace de quelques mètres. La Lounge Pool ajoute de l’eau et de la fraîcheur à l’espace, l’ombre de la pergola une autre lumière, la cuisine commence à travailler. Un déjeuner léger, un bain de mer, puis de nouveau le transat.
 
 C’est le moment où rien ne doit être décidé : il suffit de se déplacer et le paysage change. Certains nagent, d’autres lisent, d’autres regardent la mer sans rien faire.
 
@@ -813,7 +1329,7 @@ La lumière change et le club se réorganise. Le bar prend le centre de la scèn
 
 #### Le bon rythme
 
-Il n’y a pas une bonne façon de passer une journée à SPIRA. Il y a celle que vous choisissez : une plage silencieuse, une fontaine, un long déjeuner, un verre à l'apéritif au Sunset. Le reste, c’est du temps.
+Il n’y a pas une bonne façon de passer une journée à SPIRA. Il y a celle que vous choisissez : une plage silencieuse, le Lounge Pool, un long déjeuner, un verre à l'apéritif au Sunset. Le reste, c’est du temps.
 
 #### L’art méditerranéen de ralentir
 
@@ -835,7 +1351,7 @@ La culture méditerranéenne a toujours considéré le repas comme une conversat
 
 #### S’entraîner à ne pas se presser
 
-Ralentir est une pratique. On commence par une chose : arriver sans l’angoisse de devoir tout faire, choisir un endroit et y rester. Le reste vient ensuite. À SPIRA, l’espace est organisé pour cela : plage, fontaine, restaurant, apéritif au Sunset. Chacun a son rythme ; le club n’en impose aucun.
+Ralentir est une pratique. On commence par une chose : arriver sans l’angoisse de devoir tout faire, choisir un endroit et y rester. Le reste vient ensuite. À SPIRA, l’espace est organisé pour cela : plage, Lounge Pool, restaurant, apéritif au Sunset. Chacun a son rythme ; le club n’en impose aucun.
 
 #### Fregene au-delà de la plage : pinède et front de mer
 
@@ -935,61 +1451,217 @@ La partie la plus utile est la conversation. Raconter l’occasion, le nombre d�
 
 ### home — https://ernesto-pro.github.io/spira-preview/es/
 
-Titolo: Respira. Has llegado.
+Titolo: El verano, en su forma más bella.
 
-SPIRA Beach Club está en Fregene: playa, fuente, cocina de mar y sombra. Se llega por un baño, se queda por el Sunset.
+Descrizione: SPIRA es un beach club en Fregene, en la costa romana: playa, Lounge Pool, cocina mediterránea, diseño y música. Una nueva forma de vivir el mar.
 
-### Playa — https://ernesto-pro.github.io/spira-preview/es/playa/
+SPIRA es un beach club en la costa romana, donde hospitalidad, cocina mediterránea, diseño y música se unen para crear una experiencia que acompaña cada momento del día. Del primer baño de la mañana al último brindis de la noche.
+
+#### The SPIRA Philosophy
+
+El arte de vivir el verano.
+
+SPIRA nace del deseo de reinterpretar la cultura de playa italiana a través de una sensibilidad contemporánea.
+
+Un lugar donde la belleza de los detalles se encuentra con la naturalidad de estar juntos. Donde el mar dialoga con el diseño, la cocina cuenta el Mediterráneo y la música acompaña el paso del día a la noche.
+
+Materiales naturales, colores auténticos, una hospitalidad atenta y una elegancia nunca ostentosa definen la identidad de SPIRA.
+
+No solo un destino, sino una forma de vivir, encontrarse y volver a estar juntos.
+
+- Mar: El punto de partida de cada experiencia. Una presencia que acompaña todo el día.
+- Estética: Materiales, formas y colores pensados para crear un diálogo natural entre arquitectura y paisaje.
+- Convivencia: El placer de compartir una mesa, un brindis, un día especial.
+- Atmósfera: Un equilibrio entre hospitalidad, música y belleza que se transforma con el paso de las horas.
+
+> «El verano no es una estación. Es una forma de sentirse.» — SPIRA — The Art of Summer Living
+
+#### Discover the Experience
+
+Cada espacio de SPIRA cuenta una forma diferente de vivir el verano. De la playa a la Lounge Pool, de la mesa al cocktail bar, hasta las citas al atardecer.
+
+- Beach Descalzos, en el Mediterráneo. (Playa): Sombrillas, hamacas y cabinas en un entorno pensado para vivir el mar con estilo y confort.
+- Lounge Pool Otra dimensión del verano. (Lounge Pool): Un espacio exclusivo donde el agua, el diseño y la convivencia se encuentran, a pocos pasos del mar.
+- Restaurant El Mediterráneo, en la mesa. (Restaurante): Una cocina que celebra el territorio, el mar y el placer italiano de compartir.
+- Cocktail Bar El arte de beber bien. (Cocktail Bar): Cócteles, interpretaciones contemporáneas y una selección de vinos para descubrir durante todo el día.
+- Sunset Cuando el verano cambia de color. (Sunset): Música, aperitivos y encuentros en la luz más bella del día.
+- Private Events Ocasiones que se convierten en recuerdos. (Eventos privados): Un lugar especial para transformar en el escenario de tus momentos más importantes.
+
+#### Tu pasaporte
+
+Compón tu día.
+
+Elige los momentos que te apetecen. El pasaporte se llena y tu día toma forma.
+
+#### Explore SPIRA
+
+Nuestro mundo, por explorar.
+
+Descubre los espacios del beach club y déjate inspirar por las distintas experiencias que componen el universo SPIRA.
+
+Representación ilustrativa del beach club, no a escala. La disposición de los espacios es indicativa.
+
+- The Beach Sol y confort. (El mar, el sol): El mar, el sol y el confort de una playa cuidada en cada detalle.
+- Lounge Pool Agua y diseño. (Agua y hospitalidad): Agua, diseño y hospitalidad en uno de los espacios más representativos del club.
+- The Restaurant Cultura mediterránea. (El placer de la mesa): La cultura mediterránea a través del placer de la mesa.
+- The Cocktail Bar Tragos y música. (El punto de encuentro): El punto de encuentro entre una copa, una conversación y la música.
+- Private Events Ocasiones especiales. (Espacios a medida): Espacios para vivir e interpretar en cada ocasión especial.
+
+#### From Day to Night
+
+SPIRA se transforma a lo largo del día, acompañando cada momento con una atmósfera distinta. Cinco capítulos de una misma historia, para vivir como quieras.
+
+- Mañana — The First Light — El mar de la mañana.: El aroma del café, la luz sobre la arena y el primer baño. El inicio de un día para dedicar a uno mismo.
+- Comida — The Mediterranean Table — El placer de la mesa.: Sabores mediterráneos, una copa de vino y el placer de reencontrarse. La comida se convierte en uno de los momentos más bellos del día.
+- Tarde — Poolside Living — Entre agua y sol.: Un baño en la Lounge Pool, un cóctel, el sol en la piel. La tarde cobra vida entre los espacios del club.
+- Atardecer — The Golden Hour — La hora más esperada.: El cielo cambia de color, la música se encuentra con el mar y los amigos se reúnen. Es el momento en que SPIRA revela otra parte de su identidad.
+- Noche — After Sunset — La belleza de quedarse.: La luz de los farolillos, una mesa preparada, nuevos encuentros y un último brindis. Porque los días más bellos merecen durar un poco más.
+
+#### The Mediterranean Table
+
+El mar es nuestro ingrediente preferido.
+
+La cocina de SPIRA nace del encuentro entre tradición italiana, cultura mediterránea e investigación contemporánea.
+
+La pesca, la estacionalidad de los ingredientes y el respeto por los sabores auténticos inspiran una propuesta pensada para compartir, entre grandes clásicos y nuevas interpretaciones.
+
+Un restaurante frente al mar donde cada detalle, de la mise en place a la selección de vinos, contribuye a contar nuestra idea de hospitalidad.
+
+- Del mar: La pesca y los sabores de la costa, interpretados por una cocina que valora la materia prima.
+- De la tierra: La riqueza del Mediterráneo, con verduras de temporada, hierbas aromáticas e ingredientes del territorio.
+- La dulzura: El final de una experiencia gastronómica que se encuentra con recuerdos, tradición y creatividad.
+- La bodega: Una selección de vinos pensada para acompañar la cocina y los distintos momentos del día.
+
+La carta cambia con la temporada y la pesca. Para alergias e intolerancias, habla con nosotros.
+
+#### The Golden Hour
+
+Nos vemos al atardecer.
+
+Hay un momento en que el mar se encuentra con el cielo, la música cambia y el día deja espacio a la noche.
+
+Es el Sunset de SPIRA.
+
+Una cita para vivir entre cócteles, aperitivos, música y el placer de reencontrarse. Una atmósfera que celebra la cultura mediterránea de estar juntos, con el horizonte como escenario natural.
+
+- Aperitivo: Sabores para compartir, copas para hacer chocar y la luz más bella del día.
+- Mixology: Cócteles icónicos e interpretaciones contemporáneas, inspirados en los aromas y colores del Mediterráneo.
+- Music: Selecciones musicales, DJ sets y citas especiales que acompañan la identidad del club.
+- People: Encuentros, amistades y nuevas conexiones. Porque son las personas quienes hacen especial un lugar.
+
+Las noches especiales se anuncian en nuestros canales. Para una mesa, escríbenos.
+
+#### Private Events & Celebrations
+
+Las ocasiones más bellas merecen un lugar especial.
+
+Hay momentos que merecen vivirse de otra manera.
+
+SPIRA ofrece espacios singulares, cocina mediterránea y hospitalidad personalizada para dar forma a eventos privados, celebraciones y encuentros de empresa.
+
+Cada proyecto nace de la escucha y se desarrolla a través del cuidado de los espacios, la propuesta gastronómica, la ambientación y el entretenimiento.
+
+- Weddings & Ceremonies: Celebraciones frente al mar, en un marco mediterráneo de carácter contemporáneo.
+- Private Dining: Comidas y cenas privadas, con propuestas gastronómicas dedicadas y atmósferas personalizadas.
+- Corporate Events: Presentaciones, encuentros de empresa, brand experience y ocasiones de networking.
+- Private Parties: Cumpleaños, aniversarios y fiestas especiales, diseñados en torno a la personalidad de quien los celebra.
+
+No publicamos un calendario fijo: cada solicitud se valora según la disponibilidad.
+
+#### Find Us
+
+En el litoral de Fregene, SPIRA interpreta uno de los destinos de playa más icónicos de la costa romana a través de un nuevo concepto de beach club.
+
+A pocos kilómetros de la capital y del aeropuerto de Fiumicino, un lugar para recuperar el placer del verano italiano.
+
+- Localidad: Fregene · Roma · Italia
+- Región: Lazio
+- Mar: Mar Tirreno
+- Aeropuerto: Fiumicino
+
+#### Your SPIRA Experience
+
+El verano te espera.
+
+Elige cómo vivir SPIRA. Nuestro equipo estará a tu disposición para acompañarte en la elección de la experiencia más adecuada a tus necesidades.
+
+La reserva será confirmada por nuestro equipo según la disponibilidad.
+
+- Beach: Reserva tu plaza en la playa o descubre nuestras fórmulas de temporada.
+- Lounge Pool: Descubre las modalidades de acceso y las experiencias dedicadas.
+- Restaurant: Reserva tu mesa y descubre nuestra cocina mediterránea.
+- Sunset: Vive el atardecer de SPIRA y reserva tu aperitivo.
+- Private Events: Cuéntanos tu ocasión y construiremos juntos tu experiencia.
+
+### Beach — https://ernesto-pro.github.io/spira-preview/es/playa/
 
 Titolo: Playa equipada en Fregene — hamacas y sombrillas | SPIRA
 
+Descrizione: La playa equipada de SPIRA en Fregene, cerca de Roma: hamacas, sombrillas, cabinas y sombra junto al mar. Descubre cómo es el día y envía tu solicitud.
+
 La playa de SPIRA es un espacio amplio y silencioso, donde el mar queda delante y todo lo demás puede esperar. Una hamaca, una sombrilla y el día que encuentra su ritmo.
 
-### Fuente — https://ernesto-pro.github.io/spira-preview/es/fuente/
+### Lounge Pool — https://ernesto-pro.github.io/spira-preview/es/lounge-pool/
 
-Titolo: La Fonte en Fregene — agua y sombra | SPIRA
+Titolo: Lounge Pool en Fregene — agua y sombra | SPIRA
+
+Descrizione: Lounge Pool de SPIRA en Fregene: agua, sombra y hamacas en un rincón tranquilo a pocos pasos de la playa. Otro ritmo para la tarde, cerca de Roma.
 
 Otra idea de la tarde: agua, sombra y una hamaca que sigue siendo tuya, con el mar que sigue haciendo de horizonte.
 
-### Restaurante — https://ernesto-pro.github.io/spira-preview/es/restaurante/
+### Restaurant — https://ernesto-pro.github.io/spira-preview/es/restaurante/
 
 Titolo: Restaurante junto al mar en Fregene — SPIRA Beach Club
 
+Descrizione: Restaurante junto al mar en Fregene: cocina mediterránea, pescado del día, comida en la terraza y cena a pocos pasos del agua. Envía tu solicitud.
+
 Una cocina mediterránea que parte de la pesca y de las verduras de temporada. Pocos platos, bien elegidos, con el mar delante y el tiempo de tu lado.
 
-### Bar — https://ernesto-pro.github.io/spira-preview/es/bar/
+### Cocktail Bar — https://ernesto-pro.github.io/spira-preview/es/bar/
 
 Titolo: Coctelería en Fregene — bebidas y vinos | SPIRA
 
+Descrizione: La coctelería de SPIRA en Fregene: clásicos, propuestas de la casa y vinos entre la playa y el aperitivo al Sunset. Una barra sin prisa, junto al mar.
+
 El bar es el punto en el que el día cambia de paso. Cócteles, vinos del Lacio y una barra donde uno se queda a gusto, con el mar a pocos metros.
 
-### Aperitivo — https://ernesto-pro.github.io/spira-preview/es/atardecer/
+### Sunset — https://ernesto-pro.github.io/spira-preview/es/atardecer/
 
 Titolo: Aperitivo al Sunset en Fregene — SPIRA Beach Club
 
+Descrizione: Aperitivo junto al mar en Fregene, cerca de Roma: cócteles, terraza y el Sunset delante. Ven por una copa o quédate a cenar. Envía tu solicitud.
+
 El momento en que el mar se calma, la terraza se llena y el día encuentra su final. En SPIRA el Sunset no es un espectáculo: es una invitación.
 
-### Eventos — https://ernesto-pro.github.io/spira-preview/es/eventos/
+### Events — https://ernesto-pro.github.io/spira-preview/es/eventos/
 
 Titolo: Eventos en Fregene — noches y fechas | SPIRA
 
+Descrizione: Los eventos de SPIRA en Fregene, cerca de Roma: noches, música y citas junto al mar. El calendario solo publica fechas confirmadas.
+
 Una noche, un encuentro, una fecha que apuntar. Los eventos de SPIRA se publican solo cuando están confirmados: ni fechas inventadas ni programas provisionales.
 
-### Eventos privados — https://ernesto-pro.github.io/spira-preview/es/eventos-privados/
+### Private Events — https://ernesto-pro.github.io/spira-preview/es/eventos-privados/
 
 Titolo: Espacio para eventos junto al mar cerca de Roma — SPIRA
 
-Bodas íntimas, cumpleaños, cenas privadas y encuentros de trabajo. SPIRA ofrece la terraza, la playa y la fuente, con una cocina que se adapta a la ocasión.
+Descrizione: Un espacio para eventos junto al mar cerca de Roma: fiestas privadas, bodas y noches de empresa en Fregene, con playa, cocina y terraza.
 
-### Experiencias — https://ernesto-pro.github.io/spira-preview/es/experiencias/
+Bodas íntimas, cumpleaños, cenas privadas y encuentros de trabajo. SPIRA ofrece la terraza, la playa y la Lounge Pool, con una cocina que se adapta a la ocasión.
+
+### Experiences — https://ernesto-pro.github.io/spira-preview/es/experiencias/
 
 Titolo: Experiencias en el beach club de Fregene — SPIRA
 
-SPIRA no es una sola cosa: es un día que cambia de ritmo. Playa, fuente, mesa, bar, Sunset y eventos, todo en el mismo lugar.
+Descrizione: Experiencias en el beach club de Fregene: playa, La Lounge Pool, restaurante, bar, Sunset y eventos. Elige tu día y envía una sola solicitud a SPIRA.
+
+SPIRA no es una sola cosa: es un día que cambia de ritmo. Playa, Lounge Pool, mesa, bar, Sunset y eventos, todo en el mismo lugar.
 
 ### Fregene — https://ernesto-pro.github.io/spira-preview/es/fregene/
 
 Titolo: Fregene: guía de la playa y el mar | SPIRA
+
+Descrizione: Fregene, entre Roma y el mar: playa, pinar, paseo marítimo y cómo vivir un día en esta costa. La guía de SPIRA Beach Club.
 
 Fregene es una franja de costa al norte de Roma, entre pinar, arena y mar. Un lugar que vive en verano y conserva, fuera de temporada, un ritmo propio.
 
@@ -997,11 +1669,15 @@ Fregene es una franja de costa al norte de Roma, entre pinar, arena y mar. Un lu
 
 Titolo: Cómo llegar a Fregene desde Roma | SPIRA
 
+Descrizione: Cómo llegar a Fregene desde Roma, Fiumicino y el aeropuerto: coche, tren y autobús, tiempos y aparcamiento. Las indicaciones de SPIRA Beach Club.
+
 Fregene es accesible desde Roma, desde Fiumicino y desde las principales vías de la zona. Aquí tienes las indicaciones prácticas para llegar a SPIRA.
 
 ### book — https://ernesto-pro.github.io/spira-preview/es/reservar/
 
 Titolo: Reserva en el beach club de Fregene — solicitud | SPIRA
+
+Descrizione: Reserva en el beach club de Fregene: envía tu solicitud para la playa, La Lounge Pool, el restaurante o un evento. Respondemos con disponibilidad y detalles.
 
 Elige lo que te interesa y dinos cuándo quieres venir. Te responderemos con disponibilidad, detalles y la mejor forma de organizar el día.
 
@@ -1009,11 +1685,15 @@ Elige lo que te interesa y dinos cuándo quieres venir. Te responderemos con dis
 
 Titolo: Contacto — SPIRA Beach Club en Fregene
 
+Descrizione: Contacta con SPIRA Beach Club en Fregene: email, teléfono e Instagram, la dirección en el paseo marítimo y cómo respondemos a las solicitudes.
+
 Para una reserva, una pregunta o un evento: escríbenos. Leemos todas las solicitudes y respondemos con información precisa.
 
 ### faq — https://ernesto-pro.github.io/spira-preview/es/faq/
 
 Titolo: Preguntas frecuentes del beach club de Fregene | SPIRA
+
+Descrizione: Preguntas frecuentes del beach club de Fregene: playa, hamacas, restaurante, niños, eventos y solicitudes. Las respuestas de SPIRA antes de llegar.
 
 Las preguntas que recibimos más a menudo, con respuestas verificadas. Si no encuentras lo que buscas, escríbenos: actualizamos esta página.
 
@@ -1029,13 +1709,13 @@ Escríbenos lo antes posible indicando la nueva fecha. Hacemos lo posible por mo
 
 **¿Los niños son bienvenidos?**
 
-Sí. En la playa y en la fuente pedimos la supervisión de un adulto, sobre todo cerca del agua. Indícanos cualquier necesidad en la solicitud.
+Sí. En la playa y en la Lounge Pool pedimos la supervisión de un adulto, sobre todo cerca del agua. Indícanos cualquier necesidad en la solicitud.
 
 **¿El club es accesible?**
 
 Estamos confirmando los detalles de accesibilidad con el club. Escríbenos con tu necesidad concreta y te responderemos con información precisa sobre acceso, servicios y recorridos.
 
-#### Playa y fuente
+#### Playa y Lounge Pool
 
 **¿Hay que reservar hamaca y sombrilla?**
 
@@ -1045,9 +1725,9 @@ Recomendamos escribir con antelación, sobre todo los fines de semana y en tempo
 
 Sí, la playa tiene sombrillas y zonas de sombra. Si tienes necesidades concretas, indícalas en la solicitud.
 
-**¿Se puede usar solo la fuente?**
+**¿Se puede usar solo la Lounge Pool?**
 
-Sí, puedes enviar una solicitud para la fuente sola. El acceso y la disponibilidad se confirman según la fecha y la temporada.
+Sí, puedes enviar una solicitud para la Lounge Pool sola. El acceso y la disponibilidad se confirman según la fecha y la temporada.
 
 #### Restaurante y eventos
 
@@ -1067,23 +1747,31 @@ Sí: bodas íntimas, cumpleaños, cenas privadas y encuentros de trabajo. Cuént
 
 Titolo: Journal — historias de Fregene | SPIRA Beach Club
 
+Descrizione: El Journal de SPIRA: historias de Fregene, cocina de mar, cultura del Sunset y días lentos en el paseo marítimo. Apuntes del beach club.
+
 Historias elegidas, nunca de relleno: Fregene, la mesa, el Sunset y la forma en que SPIRA los vive.
 
 ### siteMap — https://ernesto-pro.github.io/spira-preview/es/mapa-del-sitio/
 
 Titolo: Mapa del sitio — SPIRA Beach Club Fregene
 
-El mapa completo de SPIRA Beach Club: playa, fuente, restaurante, bar, eventos, Journal e información práctica, con cada página enlazada en los cuatro idiomas del sitio.
+Descrizione: Mapa del sitio de SPIRA Beach Club: todas las páginas públicas, las experiencias, el Journal y las versiones en italiano, inglés, francés y español.
+
+El mapa completo de SPIRA Beach Club: playa, Lounge Pool, restaurante, bar, eventos, Journal e información práctica, con cada página enlazada en los cuatro idiomas del sitio.
 
 ### privacy — https://ernesto-pro.github.io/spira-preview/es/politica-de-privacidad/
 
 Titolo: Privacidad — SPIRA Beach Club Fregene
+
+Descrizione: Aviso de privacidad de SPIRA Beach Club: qué datos recogemos con las solicitudes, cómo los usamos, cuánto tiempo los conservamos y cómo ejercer tus derechos.
 
 Esta política explica qué datos recogemos cuando nos escribes o envías una solicitud, por qué los tratamos y cómo puedes ejercer tus derechos.
 
 ### cookies — https://ernesto-pro.github.io/spira-preview/es/politica-de-cookies/
 
 Titolo: Política de cookies — SPIRA Beach Club
+
+Descrizione: Política de cookies de SPIRA Beach Club: cookies técnicas, analítica opcional y preferencias. Nada se mide sin tu consentimiento y puedes cambiar de idea.
 
 El sitio usa las cookies técnicas necesarias y, solo con tu consentimiento, una medición agregada de las visitas.
 
@@ -1093,7 +1781,7 @@ El sitio usa las cookies técnicas necesarias y, solo con tu consentimiento, una
 
 URL: https://ernesto-pro.github.io/spira-preview/es/journal/a-day-at-spira/ · Pubblicato: 2026-06-12 · Aggiornato: 2026-11-27 · Categoria: experiences
 
-Cómo cambia el ritmo de un día en el club: la playa por la mañana, la fuente por la tarde, el bar cuando baja la luz.
+Cómo cambia el ritmo de un día en el club: la playa por la mañana, la Lounge Pool por la tarde, el bar cuando baja la luz.
 
 #### La mañana
 
@@ -1103,7 +1791,7 @@ Se abren las sombrillas, el bar prepara el primer café. No hay un programa que 
 
 #### La tarde
 
-Cuando sube el sol, el centro del día se desplaza unos metros. La fuente añade agua y frescura al espacio, la sombra de la pérgola otra luz, la cocina empieza a trabajar. Una comida ligera, un baño en el mar y de nuevo la tumbona.
+Cuando sube el sol, el centro del día se desplaza unos metros. La Lounge Pool añade agua y frescura al espacio, la sombra de la pérgola otra luz, la cocina empieza a trabajar. Una comida ligera, un baño en el mar y de nuevo la tumbona.
 
 Es el momento en que no hay que decidir nada: basta moverse y el paisaje cambia. Unos nadan, otros leen, otros miran el mar sin hacer nada.
 
@@ -1113,7 +1801,7 @@ La luz cambia y el club se reorganiza. El bar ocupa el centro, la terraza se lle
 
 #### El ritmo justo
 
-No hay una forma correcta de pasar un día en SPIRA. Hay la que eliges tú: una playa silenciosa, una fuente, una comida larga, una copa en el aperitivo al Sunset. El resto es tiempo.
+No hay una forma correcta de pasar un día en SPIRA. Hay la que eliges tú: una playa silenciosa, la Lounge Pool, una comida larga, una copa en el aperitivo al Sunset. El resto es tiempo.
 
 #### El arte mediterráneo de bajar el ritmo
 
@@ -1135,7 +1823,7 @@ La cultura mediterránea siempre ha entendido la comida como una conversación, 
 
 #### Practicar sin prisa
 
-Bajar el ritmo es una práctica. Se empieza por una cosa: llegar sin la ansiedad de tener que hacerlo todo, elegir un lugar y quedarse. El resto viene después. En SPIRA el espacio está organizado para eso: playa, fuente, restaurante, aperitivo al Sunset. Cada uno tiene su ritmo; el club no impone ninguno.
+Bajar el ritmo es una práctica. Se empieza por una cosa: llegar sin la ansiedad de tener que hacerlo todo, elegir un lugar y quedarse. El resto viene después. En SPIRA el espacio está organizado para eso: playa, Lounge Pool, restaurante, aperitivo al Sunset. Cada uno tiene su ritmo; el club no impone ninguno.
 
 #### Fregene más allá de la playa: pinar y paseo marítimo
 
