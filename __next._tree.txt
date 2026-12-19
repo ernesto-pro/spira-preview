@@ -4,4 +4,4 @@
 :HL["/spira-preview/media/generated/home-hero/home-hero-1080.jpg","image",{"type":"image/avif","fetchPriority":"high","imageSrcSet":"/spira-preview/media/generated/home-hero/home-hero-480.avif 480w, /spira-preview/media/generated/home-hero/home-hero-768.avif 768w, /spira-preview/media/generated/home-hero/home-hero-1080.avif 1080w","imageSizes":"(max-width: 900px) calc(100vw - 2.4rem), 52vw"}]
 2:[["children",{"s":"__PAGE__","h":128}]]
 1:[["children",{"s":"(it)","h":48,"c":"$Q2"}]]
-0:{"b":"1aikWkMcT1hQoam-ISmNX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"EOcuRkvzXFk3fb8qE4Aau","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
