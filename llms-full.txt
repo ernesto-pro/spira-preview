@@ -8,7 +8,7 @@ SPIRA Beach Club si trova a Fregene (Fiumicino), vicino a Roma. Ultima revisione
 
 - Nome pubblico: SPIRA Beach Club
 - Nome breve: SPIRA
-- Tagline: The Art of Summer Living.
+- Tagline: The Art of Living by the Sea.
 - Descrizione: SPIRA è un beach club sulla costa romana, a Fregene: spiaggia, Lounge Pool, cucina mediterranea, design, musica e Sunset.
 - Lingue di servizio: Italiano, inglese, francese, spagnolo
 - Email ufficiale: info@spirabeachclub.it
@@ -35,7 +35,7 @@ SPIRA Beach Club si trova a Fregene (Fiumicino), vicino a Roma. Ultima revisione
 
 ### home — https://ernesto-pro.github.io/spira-preview/
 
-Titolo: L’estate, nella sua forma più bella.
+Titolo: Il mare, nella sua forma più bella.
 
 Descrizione: SPIRA è un beach club a Fregene, sulla costa romana: spiaggia, Lounge Pool, cucina mediterranea, design e musica. Un nuovo modo di vivere il mare.
 
@@ -43,7 +43,7 @@ SPIRA è un beach club sulla costa romana, dove ospitalità, cucina mediterranea
 
 #### The SPIRA Philosophy
 
-L’arte di vivere l’estate.
+L’arte di vivere il mare.
 
 SPIRA nasce dal desiderio di reinterpretare la cultura balneare italiana attraverso una sensibilità contemporanea.
 
@@ -58,17 +58,17 @@ Non soltanto una destinazione, ma un modo di vivere, incontrarsi e ritrovarsi.
 - Convivialità: Il piacere di condividere una tavola, un brindisi, una giornata speciale.
 - Atmosfera: Un equilibrio tra ospitalità, musica e bellezza, che si trasforma con il passare delle ore.
 
-> «L’estate non è una stagione. È un modo di sentirsi.» — SPIRA — The Art of Summer Living
+> «La bellezza non ha fretta. È un modo di sentirsi.» — SPIRA — The Art of Living by the Sea
 
 #### Discover the Experience
 
-Ogni spazio di SPIRA racconta un modo diverso di vivere l’estate. Dalla spiaggia alla Lounge Pool, dalla tavola al cocktail bar, fino agli appuntamenti al tramonto.
+Ogni spazio di SPIRA racconta un modo diverso di vivere il mare. Dalla spiaggia alla Lounge Pool, dalla tavola al cocktail bar, fino agli appuntamenti al tramonto.
 
 - Beach A piedi nudi, sul Mediterraneo. (Spiaggia): Ombrelloni, lettini e cabine in un ambiente pensato per vivere il mare con stile e comfort.
-- Lounge Pool Un’altra dimensione dell’estate. (Lounge Pool): Uno spazio esclusivo in cui acqua, design e convivialità si incontrano, a pochi passi dal mare.
+- Lounge Pool Un’altra dimensione del mare. (Lounge Pool): Uno spazio esclusivo in cui acqua, design e convivialità si incontrano, a pochi passi dal mare.
 - Restaurant Il Mediterraneo, a tavola. (Ristorante): Una cucina che celebra il territorio, il mare e il piacere italiano della condivisione.
 - Cocktail Bar L’arte del bere bene. (Cocktail Bar): Cocktail, interpretazioni contemporanee e una selezione di vini da scoprire durante tutta la giornata.
-- Sunset Quando l’estate cambia colore. (Sunset): Musica, aperitivi e incontri nella luce più bella della giornata.
+- Sunset Quando il cielo cambia colore. (Sunset): Musica, aperitivi e incontri nella luce più bella della giornata.
 - Private Events Occasioni che diventano ricordi. (Eventi privati): Un luogo speciale da trasformare nello scenario dei tuoi momenti più importanti.
 
 #### Il tuo passaporto
@@ -156,7 +156,7 @@ Non pubblichiamo un calendario fisso: ogni richiesta viene valutata in base alla
 
 Sul litorale di Fregene, SPIRA interpreta una delle destinazioni balneari più iconiche della costa romana attraverso un nuovo concetto di beach club.
 
-A pochi chilometri dalla Capitale e dall’aeroporto di Fiumicino, un luogo in cui ritrovare il piacere dell’estate italiana.
+A pochi chilometri dalla Capitale e dall’aeroporto di Fiumicino, un luogo in cui ritrovare il piacere dello stare al mare.
 
 - Località: Fregene · Roma · Italia
 - Regione: Lazio
@@ -165,7 +165,7 @@ A pochi chilometri dalla Capitale e dall’aeroporto di Fiumicino, un luogo in c
 
 #### Your SPIRA Experience
 
-L’estate ti aspetta.
+Il mare ti aspetta.
 
 Scegli come vivere SPIRA. Il nostro team sarà a disposizione per accompagnarti nella scelta dell’esperienza più adatta alle tue esigenze.
 
@@ -247,7 +247,7 @@ Titolo: Fregene: guida a spiaggia, pineta e mare | SPIRA
 
 Descrizione: Fregene, tra Roma e il mare: spiaggia, pineta, lungomare e come vivere la costa in una giornata. La guida di SPIRA Beach Club, con consigli pratici.
 
-Fregene è una striscia di costa a nord di Roma, tra pineta, sabbia e mare. Un luogo che vive d’estate e conserva, fuori stagione, un ritmo tutto suo.
+Fregene è una striscia di costa a nord di Roma, tra pineta, sabbia e mare. Un luogo che vive di luce e di mare, con un ritmo tutto suo.
 
 ### arrival — https://ernesto-pro.github.io/spira-preview/come-arrivare/
 
@@ -507,7 +507,7 @@ La parte più utile è la conversazione. Raccontare l’occasione, il numero deg
 
 ### home — https://ernesto-pro.github.io/spira-preview/en/
 
-Titolo: Summer, in its most beautiful form.
+Titolo: The sea, in its most beautiful form.
 
 Descrizione: SPIRA is a beach club in Fregene, on the Roman coast: beach, Lounge Pool, Mediterranean cuisine, design and music. A new way to live the sea.
 
@@ -515,7 +515,7 @@ SPIRA is a beach club on the Roman coast, where hospitality, Mediterranean cuisi
 
 #### The SPIRA Philosophy
 
-The art of living summer.
+The art of living the sea.
 
 SPIRA was born from the desire to reinterpret Italian beach culture through a contemporary sensibility.
 
@@ -530,17 +530,17 @@ Not just a destination, but a way of living, meeting and coming back together.
 - Conviviality: The pleasure of sharing a table, a toast, a special day.
 - Atmosphere: A balance of hospitality, music and beauty that changes as the hours pass.
 
-> “Summer is not a season. It is a way of feeling.” — SPIRA — The Art of Summer Living
+> “Beauty has no hurry. It is a way of feeling.” — SPIRA — The Art of Living by the Sea
 
 #### Discover the Experience
 
-Every space at SPIRA tells a different way of living summer. From the beach to the Lounge Pool, from the table to the cocktail bar, up to sunset appointments.
+Every space at SPIRA tells a different way of living by the sea. From the beach to the Lounge Pool, from the table to the cocktail bar, up to sunset appointments.
 
 - Beach Barefoot, on the Mediterranean. (Beach): Parasols, sunbeds and cabins in a setting designed to live the sea with style and comfort.
-- Lounge Pool Another dimension of summer. (Lounge Pool): An exclusive space where water, design and conviviality meet, a few steps from the sea.
+- Lounge Pool Another dimension of the sea. (Lounge Pool): An exclusive space where water, design and conviviality meet, a few steps from the sea.
 - Restaurant The Mediterranean, at the table. (Restaurant): A kitchen that celebrates the land, the sea and the Italian pleasure of sharing.
 - Cocktail Bar The art of drinking well. (Cocktail Bar): Cocktails, contemporary interpretations and a selection of wines to discover throughout the day.
-- Sunset When summer changes colour. (Sunset): Music, aperitifs and encounters in the most beautiful light of the day.
+- Sunset When the sky changes colour. (Sunset): Music, aperitifs and encounters in the most beautiful light of the day.
 - Private Events Occasions that become memories. (Private Events): A special place to turn into the setting of your most important moments.
 
 #### Your passport
@@ -628,7 +628,7 @@ We do not publish a fixed calendar: every request is reviewed according to avail
 
 On the Fregene coast, SPIRA interprets one of the most iconic seaside destinations of the Roman coast through a new concept of beach club.
 
-A few kilometres from the capital and Fiumicino airport, a place to rediscover the pleasure of the Italian summer.
+A few kilometres from the capital and Fiumicino airport, a place to rediscover the pleasure of being by the sea.
 
 - Locality: Fregene · Rome · Italy
 - Region: Lazio
@@ -637,7 +637,7 @@ A few kilometres from the capital and Fiumicino airport, a place to rediscover t
 
 #### Your SPIRA Experience
 
-Summer is waiting.
+The sea is waiting.
 
 Choose how to live SPIRA. Our team will be available to guide you in choosing the experience best suited to your needs.
 
@@ -719,7 +719,7 @@ Titolo: Fregene: a guide to the beach and the sea | SPIRA
 
 Descrizione: Fregene, between Rome and the sea: beach, pinewood, seafront and how to spend a day on this stretch of coast. The SPIRA Beach Club guide.
 
-Fregene is a strip of coast north of Rome, between pinewood, sand and sea. A place that lives in summer and keeps, out of season, a rhythm of its own.
+Fregene is a strip of coast north of Rome, between pinewood, sand and sea. A place that lives by light and sea, with a rhythm of its own.
 
 ### arrival — https://ernesto-pro.github.io/spira-preview/en/getting-here/
 
@@ -979,7 +979,7 @@ The most useful part is the conversation. Describing the occasion, the number of
 
 ### home — https://ernesto-pro.github.io/spira-preview/fr/
 
-Titolo: L’été, dans sa plus belle forme.
+Titolo: La mer, dans sa plus belle forme.
 
 Descrizione: SPIRA est un beach club à Fregene, sur la côte romaine : plage, Lounge Pool, cuisine méditerranéenne, design et musique. Une nouvelle façon de vivre la mer.
 
@@ -987,7 +987,7 @@ SPIRA est un beach club sur la côte romaine, où hospitalité, cuisine méditer
 
 #### The SPIRA Philosophy
 
-L’art de vivre l’été.
+L’art de vivre la mer.
 
 SPIRA naît du désir de réinterpréter la culture balnéaire italienne à travers une sensibilité contemporaine.
 
@@ -1002,17 +1002,17 @@ Non seulement une destination, mais une façon de vivre, de se rencontrer et de 
 - Convivialité: Le plaisir de partager une table, un toast, une journée spéciale.
 - Atmosphère: Un équilibre entre hospitalité, musique et beauté, qui se transforme au fil des heures.
 
-> « L’été n’est pas une saison. C’est une façon de se sentir. » — SPIRA — The Art of Summer Living
+> « La beauté n’a pas d’hâte. C’est une façon de se sentir. » — SPIRA — The Art of Living by the Sea
 
 #### Discover the Experience
 
-Chaque espace de SPIRA raconte une façon différente de vivre l’été. De la plage au Lounge Pool, de la table au cocktail bar, jusqu’aux rendez-vous au coucher du soleil.
+Chaque espace de SPIRA raconte une façon différente de vivre la mer. De la plage au Lounge Pool, de la table au cocktail bar, jusqu’aux rendez-vous au coucher du soleil.
 
 - Beach Pieds nus, sur la Méditerranée. (Plage): Parasols, transats et cabines dans un environnement pensé pour vivre la mer avec style et confort.
-- Lounge Pool Une autre dimension de l’été. (Lounge Pool): Un espace exclusif où l’eau, le design et la convivialité se rencontrent, à quelques pas de la mer.
+- Lounge Pool Une autre dimension de la mer. (Lounge Pool): Un espace exclusif où l’eau, le design et la convivialité se rencontrent, à quelques pas de la mer.
 - Restaurant La Méditerranée, à table. (Restaurant): Une cuisine qui célèbre le terroir, la mer et le plaisir italien du partage.
 - Cocktail Bar L’art de bien boire. (Cocktail Bar): Cocktails, interprétations contemporaines et une sélection de vins à découvrir tout au long de la journée.
-- Sunset Quand l’été change de couleur. (Sunset): Musique, apéritifs et rencontres dans la plus belle lumière de la journée.
+- Sunset Quand le ciel change de couleur. (Sunset): Musique, apéritifs et rencontres dans la plus belle lumière de la journée.
 - Private Events Des occasions qui deviennent des souvenirs. (Événements privés): Un lieu spécial à transformer en décor de vos moments les plus importants.
 
 #### Votre passeport
@@ -1100,7 +1100,7 @@ Nous ne publions pas de calendrier fixe : chaque demande est étudiée selon les
 
 Sur le littoral de Fregene, SPIRA interprète l’une des destinations balnéaires les plus emblématiques de la côte romaine à travers un nouveau concept de beach club.
 
-À quelques kilomètres de la capitale et de l’aéroport de Fiumicino, un lieu où retrouver le plaisir de l’été italien.
+À quelques kilomètres de la capitale et de l’aéroport de Fiumicino, un lieu où retrouver le plaisir d’être au bord de la mer.
 
 - Localité: Fregene · Rome · Italie
 - Région: Latium
@@ -1109,7 +1109,7 @@ Sur le littoral de Fregene, SPIRA interprète l’une des destinations balnéair
 
 #### Your SPIRA Experience
 
-L’été vous attend.
+La mer vous attend.
 
 Choisissez comment vivre SPIRA. Notre équipe sera à votre disposition pour vous accompagner dans le choix de l’expérience la plus adaptée à vos envies.
 
@@ -1191,7 +1191,7 @@ Titolo: Fregene : guide de la plage et de la mer | SPIRA
 
 Descrizione: Fregene, entre Rome et la mer : plage, pinède, front de mer et comment passer une journée sur cette côte. Le guide de SPIRA Beach Club.
 
-Fregene est une bande de côte au nord de Rome, entre pinède, sable et mer. Un lieu qui vit en été et garde, hors saison, un rythme bien à lui.
+Fregene est une bande de côte au nord de Rome, entre pinède, sable et mer. Un lieu qui vit de lumière et de mer, avec un rythme bien à lui.
 
 ### arrival — https://ernesto-pro.github.io/spira-preview/fr/comment-venir/
 
@@ -1451,7 +1451,7 @@ La partie la plus utile est la conversation. Raconter l’occasion, le nombre d�
 
 ### home — https://ernesto-pro.github.io/spira-preview/es/
 
-Titolo: El verano, en su forma más bella.
+Titolo: El mar, en su forma más bella.
 
 Descrizione: SPIRA es un beach club en Fregene, en la costa romana: playa, Lounge Pool, cocina mediterránea, diseño y música. Una nueva forma de vivir el mar.
 
@@ -1459,7 +1459,7 @@ SPIRA es un beach club en la costa romana, donde hospitalidad, cocina mediterrá
 
 #### The SPIRA Philosophy
 
-El arte de vivir el verano.
+El arte de vivir el mar.
 
 SPIRA nace del deseo de reinterpretar la cultura de playa italiana a través de una sensibilidad contemporánea.
 
@@ -1474,17 +1474,17 @@ No solo un destino, sino una forma de vivir, encontrarse y volver a estar juntos
 - Convivencia: El placer de compartir una mesa, un brindis, un día especial.
 - Atmósfera: Un equilibrio entre hospitalidad, música y belleza que se transforma con el paso de las horas.
 
-> «El verano no es una estación. Es una forma de sentirse.» — SPIRA — The Art of Summer Living
+> «La belleza no tiene prisa. Es una forma de sentirse.» — SPIRA — The Art of Living by the Sea
 
 #### Discover the Experience
 
-Cada espacio de SPIRA cuenta una forma diferente de vivir el verano. De la playa a la Lounge Pool, de la mesa al cocktail bar, hasta las citas al atardecer.
+Cada espacio de SPIRA cuenta una forma diferente de vivir el mar. De la playa a la Lounge Pool, de la mesa al cocktail bar, hasta las citas al atardecer.
 
 - Beach Descalzos, en el Mediterráneo. (Playa): Sombrillas, hamacas y cabinas en un entorno pensado para vivir el mar con estilo y confort.
-- Lounge Pool Otra dimensión del verano. (Lounge Pool): Un espacio exclusivo donde el agua, el diseño y la convivencia se encuentran, a pocos pasos del mar.
+- Lounge Pool Otra dimensión del mar. (Lounge Pool): Un espacio exclusivo donde el agua, el diseño y la convivencia se encuentran, a pocos pasos del mar.
 - Restaurant El Mediterráneo, en la mesa. (Restaurante): Una cocina que celebra el territorio, el mar y el placer italiano de compartir.
 - Cocktail Bar El arte de beber bien. (Cocktail Bar): Cócteles, interpretaciones contemporáneas y una selección de vinos para descubrir durante todo el día.
-- Sunset Cuando el verano cambia de color. (Sunset): Música, aperitivos y encuentros en la luz más bella del día.
+- Sunset Cuando el cielo cambia de color. (Sunset): Música, aperitivos y encuentros en la luz más bella del día.
 - Private Events Ocasiones que se convierten en recuerdos. (Eventos privados): Un lugar especial para transformar en el escenario de tus momentos más importantes.
 
 #### Tu pasaporte
@@ -1572,7 +1572,7 @@ No publicamos un calendario fijo: cada solicitud se valora según la disponibili
 
 En el litoral de Fregene, SPIRA interpreta uno de los destinos de playa más icónicos de la costa romana a través de un nuevo concepto de beach club.
 
-A pocos kilómetros de la capital y del aeropuerto de Fiumicino, un lugar para recuperar el placer del verano italiano.
+A pocos kilómetros de la capital y del aeropuerto de Fiumicino, un lugar para recuperar el placer de estar junto al mar.
 
 - Localidad: Fregene · Roma · Italia
 - Región: Lazio
@@ -1581,7 +1581,7 @@ A pocos kilómetros de la capital y del aeropuerto de Fiumicino, un lugar para r
 
 #### Your SPIRA Experience
 
-El verano te espera.
+El mar te espera.
 
 Elige cómo vivir SPIRA. Nuestro equipo estará a tu disposición para acompañarte en la elección de la experiencia más adecuada a tus necesidades.
 
@@ -1663,7 +1663,7 @@ Titolo: Fregene: guía de la playa y el mar | SPIRA
 
 Descrizione: Fregene, entre Roma y el mar: playa, pinar, paseo marítimo y cómo vivir un día en esta costa. La guía de SPIRA Beach Club.
 
-Fregene es una franja de costa al norte de Roma, entre pinar, arena y mar. Un lugar que vive en verano y conserva, fuera de temporada, un ritmo propio.
+Fregene es una franja de costa al norte de Roma, entre pinar, arena y mar. Un lugar que vive de luz y de mar, con un ritmo propio.
 
 ### arrival — https://ernesto-pro.github.io/spira-preview/es/como-llegar/
 
